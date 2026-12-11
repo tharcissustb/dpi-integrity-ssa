@@ -1,0 +1,208 @@
+iso3,country,region_code,region,income_group,source_country,year,control_corruption_estimate,standard_error,source_id
+ASM,American Samoa,EAS,East Asia & Pacific,High income,American Samoa,2024,1.1762344,0.4352535,WGI2025
+AUS,Australia,EAS,East Asia & Pacific,High income,Australia,2024,1.8520196,0.1729942,WGI2025
+BRN,Brunei Darussalam,EAS,East Asia & Pacific,High income,Brunei Darussalam,2024,1.1861774,0.2358796,WGI2025
+KHM,Cambodia,EAS,East Asia & Pacific,Lower middle income,Cambodia,2024,-1.2328592,0.1679934,WGI2025
+CHN,China,EAS,East Asia & Pacific,Upper middle income,China,2024,0.0886811,0.1626058,WGI2025
+FJI,Fiji,EAS,East Asia & Pacific,Upper middle income,Fiji,2024,0.5626875,0.3003849,WGI2025
+PYF,French Polynesia,EAS,East Asia & Pacific,High income,French Polynesia,2024,-0.2085367,0.9703385,WGI2025
+GUM,Guam,EAS,East Asia & Pacific,High income,Guam,2024,1.1762344,0.4352535,WGI2025
+HKG,"Hong Kong SAR, China",EAS,East Asia & Pacific,High income,"Hong Kong SAR, China",2024,1.5721573,0.1714302,WGI2025
+IDN,Indonesia,EAS,East Asia & Pacific,Upper middle income,Indonesia,2024,-0.5446152,0.1575655,WGI2025
+JPN,Japan,EAS,East Asia & Pacific,High income,Japan,2024,1.3570132,0.173858,WGI2025
+KIR,Kiribati,EAS,East Asia & Pacific,Lower middle income,Kiribati,2024,0.3745658,0.3566027,WGI2025
+PRK,"Korea, Dem. People's Rep.",EAS,East Asia & Pacific,Low income,"Korea, Dem. People's Rep.",2024,-1.55738279999999,0.2077675,WGI2025
+KOR,"Korea, Rep.",EAS,East Asia & Pacific,High income,"Korea, Rep.",2024,0.8495586,0.1606654,WGI2025
+LAO,Lao PDR,EAS,East Asia & Pacific,Lower middle income,Lao PDR,2024,-0.979896099999999,0.191266,WGI2025
+MAC,"Macao SAR, China",EAS,East Asia & Pacific,High income,"Macao SAR, China",2024,0.5733844,0.2832675,WGI2025
+MYS,Malaysia,EAS,East Asia & Pacific,Upper middle income,Malaysia,2024,0.4983973,0.161732,WGI2025
+MHL,Marshall Islands,EAS,East Asia & Pacific,Upper middle income,Marshall Islands,2024,0.3907327,0.36071,WGI2025
+FSM,"Micronesia, Fed. Sts.",EAS,East Asia & Pacific,Upper middle income,"Micronesia, Fed. Sts.",2024,0.7080176,0.3566027,WGI2025
+MNG,Mongolia,EAS,East Asia & Pacific,Upper middle income,Mongolia,2024,-0.4859579,0.1584687,WGI2025
+MMR,Myanmar,EAS,East Asia & Pacific,Lower middle income,Myanmar,2024,-1.2527062,0.1725893,WGI2025
+NRU,Naoero,EAS,East Asia & Pacific,High income,Nauru,2024,0.5049337,0.4290148,WGI2025
+NCL,New Caledonia,EAS,East Asia & Pacific,High income,New Caledonia,2024,0.1263751,0.9703385,WGI2025
+NZL,New Zealand,EAS,East Asia & Pacific,High income,New Zealand,2024,1.9285412,0.1727276,WGI2025
+PLW,Palau,EAS,East Asia & Pacific,High income,Palau,2024,0.5049337,0.4290148,WGI2025
+PNG,Papua New Guinea,EAS,East Asia & Pacific,Lower middle income,Papua New Guinea,2024,-0.7973513,0.1893116,WGI2025
+PHL,Philippines,EAS,East Asia & Pacific,Upper middle income,Philippines,2024,-0.5766165,0.1575655,WGI2025
+WSM,Samoa,EAS,East Asia & Pacific,Upper middle income,Samoa,2024,0.6881137,0.3434775,WGI2025
+SGP,Singapore,EAS,East Asia & Pacific,High income,Singapore,2024,1.9681221,0.1610359,WGI2025
+SLB,Solomon Islands,EAS,East Asia & Pacific,Lower middle income,Solomon Islands,2024,-0.1401036,0.2814729,WGI2025
+THA,Thailand,EAS,East Asia & Pacific,Upper middle income,Thailand,2024,-0.5273456,0.1619507,WGI2025
+TLS,Timor-Leste,EAS,East Asia & Pacific,Lower middle income,Timor-Leste,2024,-0.3775174,0.2074552,WGI2025
+TON,Tonga,EAS,East Asia & Pacific,Upper middle income,Tonga,2024,-0.3992192,0.3159822,WGI2025
+TUV,Tuvalu,EAS,East Asia & Pacific,Upper middle income,Tuvalu,2024,0.5787137,0.36071,WGI2025
+VUT,Vanuatu,EAS,East Asia & Pacific,Lower middle income,Vanuatu,2024,-0.1506043,0.2748826,WGI2025
+VNM,Viet Nam,EAS,East Asia & Pacific,Upper middle income,Viet Nam,2024,-0.2516989,0.1667215,WGI2025
+ALB,Albania,ECS,Europe & Central Asia,Upper middle income,Albania,2024,-0.420760099999999,0.172077,WGI2025
+AND,Andorra,ECS,Europe & Central Asia,High income,Andorra,2024,1.1762344,0.4352535,WGI2025
+ARM,Armenia,ECS,Europe & Central Asia,Upper middle income,Armenia,2024,0.1446809,0.1925452,WGI2025
+AUT,Austria,ECS,Europe & Central Asia,High income,Austria,2024,1.2944469,0.1607375,WGI2025
+AZE,Azerbaijan,ECS,Europe & Central Asia,Upper middle income,Azerbaijan,2024,-0.775077799999999,0.1940247,WGI2025
+BLR,Belarus,ECS,Europe & Central Asia,Upper middle income,Belarus,2024,-0.5781294,0.1801832,WGI2025
+BEL,Belgium,ECS,Europe & Central Asia,High income,Belgium,2024,1.4687812,0.1607375,WGI2025
+BIH,Bosnia and Herzegovina,ECS,Europe & Central Asia,Upper middle income,Bosnia and Herzegovina,2024,-0.5128682,0.1783598,WGI2025
+BGR,Bulgaria,ECS,Europe & Central Asia,High income,Bulgaria,2024,-0.240017999999999,0.1516821,WGI2025
+HRV,Croatia,ECS,Europe & Central Asia,High income,Croatia,2024,0.1486813,0.1516821,WGI2025
+CYP,Cyprus,ECS,Europe & Central Asia,High income,Cyprus,2024,0.5324784,0.1607375,WGI2025
+CZE,Czechia,ECS,Europe & Central Asia,High income,Czechia,2024,0.9310659,0.1516821,WGI2025
+DNK,Denmark,ECS,Europe & Central Asia,High income,Denmark,2024,2.2874751,0.1620245,WGI2025
+EST,Estonia,ECS,Europe & Central Asia,High income,Estonia,2024,1.669321,0.1516821,WGI2025
+FIN,Finland,ECS,Europe & Central Asia,High income,Finland,2024,2.1920863,0.1620245,WGI2025
+FRA,France,ECS,Europe & Central Asia,High income,France,2024,1.2182239,0.1607375,WGI2025
+GEO,Georgia,ECS,Europe & Central Asia,Upper middle income,Georgia,2024,0.3810861,0.1783598,WGI2025
+DEU,Germany,ECS,Europe & Central Asia,High income,Germany,2024,1.7734211,0.1607375,WGI2025
+GRC,Greece,ECS,Europe & Central Asia,High income,Greece,2024,0.2996813,0.1607375,WGI2025
+GRL,Greenland,ECS,Europe & Central Asia,High income,Greenland,2024,1.482751,0.3520606,WGI2025
+HUN,Hungary,ECS,Europe & Central Asia,High income,Hungary,2024,0.0394373,0.1516821,WGI2025
+ISL,Iceland,ECS,Europe & Central Asia,High income,Iceland,2024,1.828818,0.1957142,WGI2025
+IRL,Ireland,ECS,Europe & Central Asia,High income,Ireland,2024,1.572589,0.1607375,WGI2025
+ITA,Italy,ECS,Europe & Central Asia,High income,Italy,2024,0.5531621,0.1607375,WGI2025
+KAZ,Kazakhstan,ECS,Europe & Central Asia,Upper middle income,Kazakhstan,2024,-0.0670903,0.1616331,WGI2025
+XKX,Kosovo,ECS,Europe & Central Asia,Upper middle income,Kosovo,2024,-0.254728299999999,0.1738815,WGI2025
+KGZ,Kyrgyz Republic,ECS,Europe & Central Asia,Lower middle income,Kyrgyz Republic,2024,-1.1364649,0.1681185,WGI2025
+LVA,Latvia,ECS,Europe & Central Asia,High income,Latvia,2024,0.8251336,0.1516821,WGI2025
+LIE,Liechtenstein,ECS,Europe & Central Asia,High income,Liechtenstein,2024,1.7550399,0.2832675,WGI2025
+LTU,Lithuania,ECS,Europe & Central Asia,High income,Lithuania,2024,0.9927892,0.1527623,WGI2025
+LUX,Luxembourg,ECS,Europe & Central Asia,High income,Luxembourg,2024,2.0157595,0.1620245,WGI2025
+MDA,Moldova,ECS,Europe & Central Asia,Upper middle income,Moldova,2024,-0.2915803,0.1705375,WGI2025
+MCO,Monaco,ECS,Europe & Central Asia,High income,Monaco,2024,1.8002811,0.4352535,WGI2025
+MNE,Montenegro,ECS,Europe & Central Asia,Upper middle income,Montenegro,2024,-0.0594344,0.1783598,WGI2025
+NLD,Netherlands,ECS,Europe & Central Asia,High income,Netherlands,2024,1.9100133,0.1620245,WGI2025
+MKD,North Macedonia,ECS,Europe & Central Asia,Upper middle income,North Macedonia,2024,-0.3292214,0.1783598,WGI2025
+NOR,Norway,ECS,Europe & Central Asia,High income,Norway,2024,1.9610085,0.1743277,WGI2025
+POL,Poland,ECS,Europe & Central Asia,High income,Poland,2024,0.794073,0.1516821,WGI2025
+PRT,Portugal,ECS,Europe & Central Asia,High income,Portugal,2024,0.8241683,0.1607375,WGI2025
+ROU,Romania,ECS,Europe & Central Asia,High income,Romania,2024,0.0259732,0.1516821,WGI2025
+RUS,Russian Federation,ECS,Europe & Central Asia,High income,Russian Federation,2024,-0.8911386,0.162942,WGI2025
+SMR,San Marino,ECS,Europe & Central Asia,High income,San Marino,2024,1.1762344,0.4352535,WGI2025
+SRB,Serbia,ECS,Europe & Central Asia,Upper middle income,Serbia,2024,-0.5608287,0.1705375,WGI2025
+SVK,Slovak Republic,ECS,Europe & Central Asia,High income,Slovak Republic,2024,0.1108201,0.1516821,WGI2025
+SVN,Slovenia,ECS,Europe & Central Asia,High income,Slovenia,2024,0.6743495,0.1516821,WGI2025
+ESP,Spain,ECS,Europe & Central Asia,High income,Spain,2024,0.7145938,0.1607375,WGI2025
+SWE,Sweden,ECS,Europe & Central Asia,High income,Sweden,2024,1.9676051,0.1607375,WGI2025
+CHE,Switzerland,ECS,Europe & Central Asia,High income,Switzerland,2024,2.0072184,0.1980511,WGI2025
+TJK,Tajikistan,ECS,Europe & Central Asia,Lower middle income,Tajikistan,2024,-1.21775639999999,0.1904842,WGI2025
+TUR,Turkiye,ECS,Europe & Central Asia,Upper middle income,Turkiye,2024,-0.5632153,0.16211,WGI2025
+TKM,Turkmenistan,ECS,Europe & Central Asia,Upper middle income,Turkmenistan,2024,-1.297223,0.2179422,WGI2025
+UKR,Ukraine,ECS,Europe & Central Asia,Upper middle income,Ukraine,2024,-0.6723809,0.162942,WGI2025
+GBR,United Kingdom,ECS,Europe & Central Asia,High income,United Kingdom,2024,1.5097548,0.1727276,WGI2025
+UZB,Uzbekistan,ECS,Europe & Central Asia,Lower middle income,Uzbekistan,2024,-0.754316299999999,0.1681673,WGI2025
+ATG,Antigua and Barbuda,LCN,Latin America & Caribbean,High income,Antigua and Barbuda,2024,0.2843876,0.2807227,WGI2025
+ARG,Argentina,LCN,Latin America & Caribbean,Upper middle income,Argentina,2024,-0.3257079,0.1628009,WGI2025
+ABW,Aruba,LCN,Latin America & Caribbean,High income,Aruba,2024,0.8687982,0.2832675,WGI2025
+BHS,"Bahamas, The",LCN,Latin America & Caribbean,High income,"Bahamas, The",2024,1.2320893,0.2080546,WGI2025
+BRB,Barbados,LCN,Latin America & Caribbean,High income,Barbados,2024,1.2257724,0.1951227,WGI2025
+BLZ,Belize,LCN,Latin America & Caribbean,Upper middle income,Belize,2024,-0.1604129,0.2093616,WGI2025
+BOL,Bolivia,LCN,Latin America & Caribbean,Lower middle income,Bolivia,2024,-0.997582699999999,0.1681291,WGI2025
+BRA,Brazil,LCN,Latin America & Caribbean,Upper middle income,Brazil,2024,-0.4088904,0.1628009,WGI2025
+CYM,Cayman Islands,LCN,Latin America & Caribbean,High income,Cayman Islands,2024,0.6044808,0.2832675,WGI2025
+CHL,Chile,LCN,Latin America & Caribbean,High income,Chile,2024,1.1057968,0.1628009,WGI2025
+COL,Colombia,LCN,Latin America & Caribbean,Upper middle income,Colombia,2024,-0.2937197,0.1614954,WGI2025
+CRI,Costa Rica,LCN,Latin America & Caribbean,High income,Costa Rica,2024,0.6792372,0.1703758,WGI2025
+CUB,Cuba,LCN,Latin America & Caribbean,Upper middle income,Cuba,2024,-0.226276999999999,0.2077675,WGI2025
+DMA,Dominica,LCN,Latin America & Caribbean,Upper middle income,Dominica,2024,0.5329662,0.2586993,WGI2025
+DOM,Dominican Republic,LCN,Latin America & Caribbean,Upper middle income,Dominican Republic,2024,-0.2654917,0.1719108,WGI2025
+ECU,Ecuador,LCN,Latin America & Caribbean,Upper middle income,Ecuador,2024,-0.775680199999999,0.1703758,WGI2025
+SLV,El Salvador,LCN,Latin America & Caribbean,Upper middle income,El Salvador,2024,-0.5765882,0.1666923,WGI2025
+GRD,Grenada,LCN,Latin America & Caribbean,Upper middle income,Grenada,2024,0.4790005,0.256322,WGI2025
+GTM,Guatemala,LCN,Latin America & Caribbean,Upper middle income,Guatemala,2024,-0.9482653,0.1719108,WGI2025
+GUY,Guyana,LCN,Latin America & Caribbean,High income,Guyana,2024,-0.346885599999999,0.1870772,WGI2025
+HTI,Haiti,LCN,Latin America & Caribbean,Lower middle income,Haiti,2024,-1.5403494,0.16989,WGI2025
+HND,Honduras,LCN,Latin America & Caribbean,Lower middle income,Honduras,2024,-1.2446903,0.1630193,WGI2025
+JAM,Jamaica,LCN,Latin America & Caribbean,Upper middle income,Jamaica,2024,-0.0962723,0.1704047,WGI2025
+MEX,Mexico,LCN,Latin America & Caribbean,Upper middle income,Mexico,2024,-0.9408772,0.1614954,WGI2025
+NIC,Nicaragua,LCN,Latin America & Caribbean,Lower middle income,Nicaragua,2024,-1.4326926,0.1664595,WGI2025
+PAN,Panama,LCN,Latin America & Caribbean,High income,Panama,2024,-0.5541186,0.1719108,WGI2025
+PRY,Paraguay,LCN,Latin America & Caribbean,Upper middle income,Paraguay,2024,-1.0248859,0.1703758,WGI2025
+PER,Peru,LCN,Latin America & Caribbean,Upper middle income,Peru,2024,-0.7203896,0.1614954,WGI2025
+PRI,Puerto Rico (US),LCN,Latin America & Caribbean,High income,Puerto Rico (US),2024,0.3976986,0.2442285,WGI2025
+KNA,St. Kitts and Nevis,LCN,Latin America & Caribbean,High income,St. Kitts and Nevis,2024,0.3480989,0.2807227,WGI2025
+LCA,St. Lucia,LCN,Latin America & Caribbean,Upper middle income,St. Lucia,2024,0.4492828,0.2586993,WGI2025
+VCT,St. Vincent and the Grenadines,LCN,Latin America & Caribbean,Upper middle income,St. Vincent and the Grenadines,2024,0.7050204,0.2586993,WGI2025
+SUR,Suriname,LCN,Latin America & Caribbean,Upper middle income,Suriname,2024,-0.3768745,0.1870772,WGI2025
+TTO,Trinidad and Tobago,LCN,Latin America & Caribbean,High income,Trinidad and Tobago,2024,-0.339819,0.1704047,WGI2025
+URY,Uruguay,LCN,Latin America & Caribbean,High income,Uruguay,2024,1.5279256,0.1703758,WGI2025
+VEN,"Venezuela, RB",LCN,Latin America & Caribbean,Lower middle income,"Venezuela, RB",2024,-1.58714009999999,0.163405,WGI2025
+VIR,Virgin Islands (U.S.),LCN,Latin America & Caribbean,High income,Virgin Islands (U.S.),2024,-0.0718587,0.4352535,WGI2025
+AFG,Afghanistan,MEA,"Middle East, N. Africa, Afghanistan & Pakistan",Low income,Afghanistan,2024,-1.3087183,0.1768236,WGI2025
+DZA,Algeria,MEA,"Middle East, N. Africa, Afghanistan & Pakistan",Upper middle income,Algeria,2024,-0.5933952,0.1720869,WGI2025
+BHR,Bahrain,MEA,"Middle East, N. Africa, Afghanistan & Pakistan",High income,Bahrain,2024,0.2540662,0.1818737,WGI2025
+DJI,Djibouti,MEA,"Middle East, N. Africa, Afghanistan & Pakistan",Lower middle income,Djibouti,2024,-0.8908098,0.1930294,WGI2025
+EGY,"Egypt, Arab Rep.",MEA,"Middle East, N. Africa, Afghanistan & Pakistan",Lower middle income,"Egypt, Arab Rep.",2024,-0.8269898,0.1685871,WGI2025
+IRN,"Iran, Islamic Rep.",MEA,"Middle East, N. Africa, Afghanistan & Pakistan",Upper middle income,"Iran, Islamic Rep.",2024,-1.14723819999999,0.1737169,WGI2025
+IRQ,Iraq,MEA,"Middle East, N. Africa, Afghanistan & Pakistan",Upper middle income,Iraq,2024,-1.2050155,0.1929106,WGI2025
+ISR,Israel,MEA,"Middle East, N. Africa, Afghanistan & Pakistan",High income,Israel,2024,0.853319,0.1957142,WGI2025
+JOR,Jordan,MEA,"Middle East, N. Africa, Afghanistan & Pakistan",Upper middle income,Jordan,2024,0.2721934,0.1586815,WGI2025
+KWT,Kuwait,MEA,"Middle East, N. Africa, Afghanistan & Pakistan",High income,Kuwait,2024,0.2183455,0.1640607,WGI2025
+LBN,Lebanon,MEA,"Middle East, N. Africa, Afghanistan & Pakistan",Lower middle income,Lebanon,2024,-1.3041344,0.1723377,WGI2025
+LBY,Libya,MEA,"Middle East, N. Africa, Afghanistan & Pakistan",Upper middle income,Libya,2024,-1.5315957,0.2032529,WGI2025
+MLT,Malta,MEA,"Middle East, N. Africa, Afghanistan & Pakistan",High income,Malta,2024,0.2667936,0.1694865,WGI2025
+MAR,Morocco,MEA,"Middle East, N. Africa, Afghanistan & Pakistan",Lower middle income,Morocco,2024,-0.5186913,0.1642868,WGI2025
+OMN,Oman,MEA,"Middle East, N. Africa, Afghanistan & Pakistan",High income,Oman,2024,0.5072492,0.1837445,WGI2025
+PAK,Pakistan,MEA,"Middle East, N. Africa, Afghanistan & Pakistan",Lower middle income,Pakistan,2024,-1.0656237,0.1619958,WGI2025
+QAT,Qatar,MEA,"Middle East, N. Africa, Afghanistan & Pakistan",High income,Qatar,2024,0.7548293,0.1837445,WGI2025
+SAU,Saudi Arabia,MEA,"Middle East, N. Africa, Afghanistan & Pakistan",High income,Saudi Arabia,2024,0.7528275,0.1818737,WGI2025
+SYR,Syrian Arab Republic,MEA,"Middle East, N. Africa, Afghanistan & Pakistan",Low income,Syrian Arab Republic,2024,-1.70162709999999,0.2011906,WGI2025
+TUN,Tunisia,MEA,"Middle East, N. Africa, Afghanistan & Pakistan",Lower middle income,Tunisia,2024,-0.220154599999999,0.1633857,WGI2025
+ARE,United Arab Emirates,MEA,"Middle East, N. Africa, Afghanistan & Pakistan",High income,United Arab Emirates,2024,1.1702182,0.1643323,WGI2025
+PSE,West Bank and Gaza,MEA,"Middle East, N. Africa, Afghanistan & Pakistan",Lower middle income,West Bank and Gaza,2024,-0.5708422,0.2437833,WGI2025
+YEM,"Yemen, Rep.",MEA,"Middle East, N. Africa, Afghanistan & Pakistan",Low income,"Yemen, Rep.",2024,-1.63587859999999,0.1876846,WGI2025
+BMU,Bermuda,NAC,North America,High income,Bermuda,2024,1.1762344,0.4352535,WGI2025
+CAN,Canada,NAC,North America,High income,Canada,2024,1.6319089,0.1720146,WGI2025
+USA,United States,NAC,North America,High income,United States,2024,1.0868914,0.1720146,WGI2025
+BGD,Bangladesh,SAS,South Asia,Lower middle income,Bangladesh,2024,-1.1021569,0.1616187,WGI2025
+BTN,Bhutan,SAS,South Asia,Lower middle income,Bhutan,2024,1.4722389,0.2009071,WGI2025
+IND,India,SAS,South Asia,Lower middle income,India,2024,-0.2953362,0.1585711,WGI2025
+MDV,Maldives,SAS,South Asia,Upper middle income,Maldives,2024,-0.335953799999999,0.3003849,WGI2025
+NPL,Nepal,SAS,South Asia,Lower middle income,Nepal,2024,-0.632602,0.1682297,WGI2025
+LKA,Sri Lanka,SAS,South Asia,Upper middle income,Sri Lanka,2024,-0.384770899999999,0.1629272,WGI2025
+AGO,Angola,SSF,Sub-Saharan Africa,Lower middle income,Angola,2024,-0.6225793,0.1645596,WGI2025
+BEN,Benin,SSF,Sub-Saharan Africa,Lower middle income,Benin,2024,-0.2407154,0.1602045,WGI2025
+BWA,Botswana,SSF,Sub-Saharan Africa,Upper middle income,Botswana,2024,0.6311414,0.1587279,WGI2025
+BFA,Burkina Faso,SSF,Sub-Saharan Africa,Low income,Burkina Faso,2024,-0.2525569,0.1594102,WGI2025
+BDI,Burundi,SSF,Sub-Saharan Africa,Low income,Burundi,2024,-1.46248849999999,0.1844317,WGI2025
+CPV,Cabo Verde,SSF,Sub-Saharan Africa,Upper middle income,Cabo Verde,2024,0.9407675,0.2029223,WGI2025
+CMR,Cameroon,SSF,Sub-Saharan Africa,Lower middle income,Cameroon,2024,-1.22428539999999,0.1544641,WGI2025
+CAF,Central African Republic,SSF,Sub-Saharan Africa,Low income,Central African Republic,2024,-1.30997079999999,0.1908638,WGI2025
+TCD,Chad,SSF,Sub-Saharan Africa,Low income,Chad,2024,-1.3909131,0.1780277,WGI2025
+COM,Comoros,SSF,Sub-Saharan Africa,Lower middle income,Comoros,2024,-1.14078259999999,0.2537583,WGI2025
+COD,"Congo, Dem. Rep.",SSF,Sub-Saharan Africa,Low income,"Congo, Dem. Rep.",2024,-1.5153396,0.156591,WGI2025
+COG,"Congo, Rep.",SSF,Sub-Saharan Africa,Lower middle income,"Congo, Rep.",2024,-1.42356899999999,0.1643334,WGI2025
+CIV,Cote d'Ivoire,SSF,Sub-Saharan Africa,Lower middle income,Cote d'Ivoire,2024,-0.2850472,0.1544641,WGI2025
+GNQ,Equatorial Guinea,SSF,Sub-Saharan Africa,Upper middle income,Equatorial Guinea,2024,-1.47309619999999,0.2164912,WGI2025
+ERI,Eritrea,SSF,Sub-Saharan Africa,Low income,Eritrea,2024,-1.6331361,0.1930294,WGI2025
+SWZ,Eswatini,SSF,Sub-Saharan Africa,Lower middle income,Eswatini,2024,-0.785159899999999,0.1936416,WGI2025
+ETH,Ethiopia,SSF,Sub-Saharan Africa,Low income,Ethiopia,2024,-0.437863299999999,0.1606654,WGI2025
+GAB,Gabon,SSF,Sub-Saharan Africa,Upper middle income,Gabon,2024,-0.936776899999999,0.1685839,WGI2025
+GMB,"Gambia, The",SSF,Sub-Saharan Africa,Low income,"Gambia, The",2024,-0.3342284,0.1544641,WGI2025
+GHA,Ghana,SSF,Sub-Saharan Africa,Lower middle income,Ghana,2024,-0.1934794,0.1477547,WGI2025
+GIN,Guinea,SSF,Sub-Saharan Africa,Lower middle income,Guinea,2024,-1.17445279999999,0.1556052,WGI2025
+GNB,Guinea-Bissau,SSF,Sub-Saharan Africa,Low income,Guinea-Bissau,2024,-1.3460193,0.2103328,WGI2025
+KEN,Kenya,SSF,Sub-Saharan Africa,Lower middle income,Kenya,2024,-0.8018297,0.1487526,WGI2025
+LSO,Lesotho,SSF,Sub-Saharan Africa,Lower middle income,Lesotho,2024,-0.302427,0.1780277,WGI2025
+LBR,Liberia,SSF,Sub-Saharan Africa,Low income,Liberia,2024,-1.0473848,0.1556052,WGI2025
+MDG,Madagascar,SSF,Sub-Saharan Africa,Low income,Madagascar,2024,-1.00991649999999,0.1594102,WGI2025
+MWI,Malawi,SSF,Sub-Saharan Africa,Low income,Malawi,2024,-0.6486607,0.1556052,WGI2025
+MLI,Mali,SSF,Sub-Saharan Africa,Low income,Mali,2024,-0.9808589,0.1544641,WGI2025
+MRT,Mauritania,SSF,Sub-Saharan Africa,Lower middle income,Mauritania,2024,-0.933744999999999,0.1668695,WGI2025
+MUS,Mauritius,SSF,Sub-Saharan Africa,Upper middle income,Mauritius,2024,0.3404819,0.1744787,WGI2025
+MOZ,Mozambique,SSF,Sub-Saharan Africa,Low income,Mozambique,2024,-1.0618104,0.1556052,WGI2025
+NAM,Namibia,SSF,Sub-Saharan Africa,Lower middle income,Namibia,2024,0.1265202,0.1587279,WGI2025
+NER,Niger,SSF,Sub-Saharan Africa,Low income,Niger,2024,-0.6169138,0.1606654,WGI2025
+NGA,Nigeria,SSF,Sub-Saharan Africa,Lower middle income,Nigeria,2024,-1.1145909,0.1527288,WGI2025
+RWA,Rwanda,SSF,Sub-Saharan Africa,Low income,Rwanda,2024,0.6254936,0.1625813,WGI2025
+STP,Sao Tome and Principe,SSF,Sub-Saharan Africa,Lower middle income,Sao Tome and Principe,2024,0.1841644,0.2065718,WGI2025
+SEN,Senegal,SSF,Sub-Saharan Africa,Lower middle income,Senegal,2024,0.1130413,0.1544641,WGI2025
+SYC,Seychelles,SSF,Sub-Saharan Africa,High income,Seychelles,2024,1.2307957,0.2361438,WGI2025
+SLE,Sierra Leone,SSF,Sub-Saharan Africa,Low income,Sierra Leone,2024,-0.702284199999999,0.1544641,WGI2025
+SOM,"Somalia, Fed. Rep.",SSF,Sub-Saharan Africa,Low income,"Somalia, Fed. Rep.",2024,-1.7861136,0.1832227,WGI2025
+ZAF,South Africa,SSF,Sub-Saharan Africa,Upper middle income,South Africa,2024,-0.191792799999999,0.1599669,WGI2025
+SSD,South Sudan,SSF,Sub-Saharan Africa,Low income,South Sudan,2024,-2.0647211,0.2221308,WGI2025
+SDN,Sudan,SSF,Sub-Saharan Africa,Low income,Sudan,2024,-1.557432,0.161264,WGI2025
+TZA,Tanzania,SSF,Sub-Saharan Africa,Lower middle income,Tanzania,2024,-0.2941052,0.1544641,WGI2025
+TGO,Togo,SSF,Sub-Saharan Africa,Lower middle income,Togo,2024,-0.6633762,0.1594102,WGI2025
+UGA,Uganda,SSF,Sub-Saharan Africa,Low income,Uganda,2024,-1.11616729999999,0.1556052,WGI2025
+ZMB,Zambia,SSF,Sub-Saharan Africa,Lower middle income,Zambia,2024,-0.4568294,0.1556052,WGI2025
+ZWE,Zimbabwe,SSF,Sub-Saharan Africa,Lower middle income,Zimbabwe,2024,-1.2516542,0.1556052,WGI2025

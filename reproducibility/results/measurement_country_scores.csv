@@ -1,0 +1,1388 @@
+scenario,iso3,score
+Original nested arithmetic mean,AGO,0.4604828042328042
+Original nested arithmetic mean,BDI,0.40178571428571425
+Original nested arithmetic mean,BEN,0.8725198412698413
+Original nested arithmetic mean,BFA,0.5444775132275133
+Original nested arithmetic mean,BWA,0.4113756613756614
+Original nested arithmetic mean,CAF,0.2683531746031746
+Original nested arithmetic mean,CIV,0.48115079365079366
+Original nested arithmetic mean,CMR,0.470734126984127
+Original nested arithmetic mean,COD,0.24470899470899474
+Original nested arithmetic mean,COG,0.18154761904761904
+Original nested arithmetic mean,COM,0.07638888888888888
+Original nested arithmetic mean,CPV,0.9464285714285715
+Original nested arithmetic mean,ERI,0.0
+Original nested arithmetic mean,ETH,0.5143849206349206
+Original nested arithmetic mean,GAB,0.03571428571428571
+Original nested arithmetic mean,GHA,0.6203703703703703
+Original nested arithmetic mean,GIN,0.42939814814814814
+Original nested arithmetic mean,GMB,0.06613756613756613
+Original nested arithmetic mean,GNB,0.2911706349206349
+Original nested arithmetic mean,GNQ,0.1111111111111111
+Original nested arithmetic mean,KEN,0.5532407407407407
+Original nested arithmetic mean,LBR,0.3526785714285714
+Original nested arithmetic mean,LSO,0.24669312169312166
+Original nested arithmetic mean,MDG,0.5335648148148148
+Original nested arithmetic mean,MLI,0.26256613756613756
+Original nested arithmetic mean,MOZ,0.3855820105820105
+Original nested arithmetic mean,MRT,0.24123677248677247
+Original nested arithmetic mean,MUS,0.8870701058201057
+Original nested arithmetic mean,MWI,0.353505291005291
+Original nested arithmetic mean,NAM,0.34623015873015867
+Original nested arithmetic mean,NER,0.07936507936507936
+Original nested arithmetic mean,NGA,0.5667989417989419
+Original nested arithmetic mean,RWA,0.6785714285714285
+Original nested arithmetic mean,SDN,0.12566137566137567
+Original nested arithmetic mean,SEN,0.04894179894179893
+Original nested arithmetic mean,SLE,0.33581349206349204
+Original nested arithmetic mean,SOM,0.1626984126984127
+Original nested arithmetic mean,STP,0.06944444444444443
+Original nested arithmetic mean,SWZ,0.45882936507936506
+Original nested arithmetic mean,SYC,0.4156746031746031
+Original nested arithmetic mean,TCD,0.011904761904761904
+Original nested arithmetic mean,TGO,0.4396494708994709
+Original nested arithmetic mean,TZA,0.8333333333333334
+Original nested arithmetic mean,UGA,0.8986441798941799
+Original nested arithmetic mean,ZAF,0.45502645502645506
+Original nested arithmetic mean,ZMB,0.6355820105820106
+Original nested arithmetic mean,ZWE,0.3422619047619048
+Equal item weights within components,AGO,0.4682539682539682
+Equal item weights within components,BDI,0.39926739926739924
+Equal item weights within components,BEN,0.8763736263736264
+Equal item weights within components,BFA,0.6224053724053724
+Equal item weights within components,BWA,0.4178876678876679
+Equal item weights within components,CAF,0.26465201465201466
+Equal item weights within components,CIV,0.5421245421245421
+Equal item weights within components,CMR,0.5531135531135531
+Equal item weights within components,COD,0.28235653235653235
+Equal item weights within components,COG,0.20512820512820515
+Equal item weights within components,COM,0.07509157509157509
+Equal item weights within components,CPV,0.9505494505494506
+Equal item weights within components,ERI,0.0
+Equal item weights within components,ETH,0.5686813186813187
+Equal item weights within components,GAB,0.038461538461538464
+Equal item weights within components,GHA,0.6984126984126985
+Equal item weights within components,GIN,0.47863247863247854
+Equal item weights within components,GMB,0.07905982905982906
+Equal item weights within components,GNB,0.29945054945054944
+Equal item weights within components,GNQ,0.09523809523809523
+Equal item weights within components,KEN,0.5891330891330891
+Equal item weights within components,LBR,0.36355311355311354
+Equal item weights within components,LSO,0.2264957264957265
+Equal item weights within components,MDG,0.5931013431013431
+Equal item weights within components,MLI,0.2805250305250306
+Equal item weights within components,MOZ,0.4508547008547008
+Equal item weights within components,MRT,0.27045177045177043
+Equal item weights within components,MUS,0.894078144078144
+Equal item weights within components,MWI,0.3733211233211233
+Equal item weights within components,NAM,0.3516483516483517
+Equal item weights within components,NER,0.07326007326007326
+Equal item weights within components,NGA,0.6498778998778999
+Equal item weights within components,RWA,0.7646520146520146
+Equal item weights within components,SDN,0.16056166056166057
+Equal item weights within components,SEN,0.06837606837606837
+Equal item weights within components,SLE,0.3397435897435897
+Equal item weights within components,SOM,0.1446886446886447
+Equal item weights within components,STP,0.06043956043956044
+Equal item weights within components,SWZ,0.5311355311355311
+Equal item weights within components,SYC,0.5155677655677655
+Equal item weights within components,TCD,0.012820512820512822
+Equal item weights within components,TGO,0.4984737484737485
+Equal item weights within components,TZA,0.9166666666666666
+Equal item weights within components,UGA,0.897130647130647
+Equal item weights within components,ZAF,0.4792429792429793
+Equal item weights within components,ZMB,0.6944444444444443
+Equal item weights within components,ZWE,0.3534798534798535
+Geometric mean of components,AGO,0.2857854577250493
+Geometric mean of components,BDI,0.0
+Geometric mean of components,BEN,0.86804770363268
+Geometric mean of components,BFA,0.49250278382097445
+Geometric mean of components,BWA,0.2572120493538467
+Geometric mean of components,CAF,0.0
+Geometric mean of components,CIV,0.4176958683903996
+Geometric mean of components,CMR,0.42129754753663623
+Geometric mean of components,COD,0.17054401801563554
+Geometric mean of components,COG,0.0
+Geometric mean of components,COM,0.0
+Geometric mean of components,CPV,0.945680901910074
+Geometric mean of components,ERI,0.0
+Geometric mean of components,ETH,0.4734559289696201
+Geometric mean of components,GAB,0.0
+Geometric mean of components,GHA,0.5883913892210105
+Geometric mean of components,GIN,0.3751713894205709
+Geometric mean of components,GMB,0.0
+Geometric mean of components,GNB,0.0
+Geometric mean of components,GNQ,0.0
+Geometric mean of components,KEN,0.4801927880700006
+Geometric mean of components,LBR,0.0
+Geometric mean of components,LSO,0.0
+Geometric mean of components,MDG,0.5295926032862103
+Geometric mean of components,MLI,0.1549495235602734
+Geometric mean of components,MOZ,0.3734503955464304
+Geometric mean of components,MRT,0.16935136348524218
+Geometric mean of components,MUS,0.8822597245503032
+Geometric mean of components,MWI,0.23302495886148156
+Geometric mean of components,NAM,0.0
+Geometric mean of components,NER,0.0
+Geometric mean of components,NGA,0.5549232223504961
+Geometric mean of components,RWA,0.6571055979515018
+Geometric mean of components,SDN,0.10977229266805827
+Geometric mean of components,SEN,0.0
+Geometric mean of components,SLE,0.0
+Geometric mean of components,SOM,0.0
+Geometric mean of components,STP,0.0
+Geometric mean of components,SWZ,0.43223512456506835
+Geometric mean of components,SYC,0.35075960711116966
+Geometric mean of components,TCD,0.0
+Geometric mean of components,TGO,0.4020032426133556
+Geometric mean of components,TZA,0.7937005259840998
+Geometric mean of components,UGA,0.895882155863272
+Geometric mean of components,ZAF,0.41319872949406233
+Geometric mean of components,ZMB,0.5861541379998052
+Geometric mean of components,ZWE,0.0
+Minimum component,AGO,0.05555555555555555
+Minimum component,BDI,0.0
+Minimum component,BEN,0.8020833333333333
+Minimum component,BFA,0.3035714285714286
+Minimum component,BWA,0.05555555555555555
+Minimum component,CAF,0.0
+Minimum component,CIV,0.25595238095238093
+Minimum component,CMR,0.21428571428571427
+Minimum component,COD,0.05555555555555555
+Minimum component,COG,0.0
+Minimum component,COM,0.0
+Minimum component,CPV,0.9166666666666667
+Minimum component,ERI,0.0
+Minimum component,ETH,0.3333333333333333
+Minimum component,GAB,0.0
+Minimum component,GHA,0.4444444444444444
+Minimum component,GIN,0.25
+Minimum component,GMB,0.0
+Minimum component,GNB,0.0
+Minimum component,GNQ,0.0
+Minimum component,KEN,0.2222222222222222
+Minimum component,LBR,0.0
+Minimum component,LSO,0.0
+Minimum component,MDG,0.4444444444444444
+Minimum component,MLI,0.05555555555555555
+Minimum component,MOZ,0.26785714285714285
+Minimum component,MRT,0.05555555555555555
+Minimum component,MUS,0.7743055555555556
+Minimum component,MWI,0.05555555555555555
+Minimum component,NAM,0.0
+Minimum component,NER,0.0
+Minimum component,NGA,0.4642857142857143
+Minimum component,RWA,0.5
+Minimum component,SDN,0.07142857142857142
+Minimum component,SEN,0.0
+Minimum component,SLE,0.0
+Minimum component,SOM,0.0
+Minimum component,STP,0.0
+Minimum component,SWZ,0.3035714285714286
+Minimum component,SYC,0.14285714285714285
+Minimum component,TCD,0.0
+Minimum component,TGO,0.2738095238095238
+Minimum component,TZA,0.5
+Minimum component,UGA,0.8452380952380952
+Minimum component,ZAF,0.2222222222222222
+Minimum component,ZMB,0.38888888888888884
+Minimum component,ZWE,0.0
+Architecture-neutral affirmative categories,AGO,0.4828042328042328
+Architecture-neutral affirmative categories,BDI,0.4702380952380952
+Architecture-neutral affirmative categories,BEN,0.8829365079365079
+Architecture-neutral affirmative categories,BFA,0.6144179894179894
+Architecture-neutral affirmative categories,BWA,0.49173280423280424
+Architecture-neutral affirmative categories,CAF,0.3353174603174603
+Architecture-neutral affirmative categories,CIV,0.5734126984126985
+Architecture-neutral affirmative categories,CMR,0.5734126984126985
+Architecture-neutral affirmative categories,COD,0.30423280423280424
+Architecture-neutral affirmative categories,COG,0.2380952380952381
+Architecture-neutral affirmative categories,COM,0.07638888888888888
+Architecture-neutral affirmative categories,CPV,0.9583333333333334
+Architecture-neutral affirmative categories,ERI,0.0
+Architecture-neutral affirmative categories,ETH,0.6051587301587301
+Architecture-neutral affirmative categories,GAB,0.07142857142857142
+Architecture-neutral affirmative categories,GHA,0.7037037037037037
+Architecture-neutral affirmative categories,GIN,0.5810185185185185
+Architecture-neutral affirmative categories,GMB,0.11375661375661376
+Architecture-neutral affirmative categories,GNB,0.32539682539682535
+Architecture-neutral affirmative categories,GNQ,0.1111111111111111
+Architecture-neutral affirmative categories,KEN,0.6944444444444443
+Architecture-neutral affirmative categories,LBR,0.4345238095238095
+Architecture-neutral affirmative categories,LSO,0.33134920634920634
+Architecture-neutral affirmative categories,MDG,0.6451719576719577
+Architecture-neutral affirmative categories,MLI,0.33994708994708994
+Architecture-neutral affirmative categories,MOZ,0.4702380952380952
+Architecture-neutral affirmative categories,MRT,0.33201058201058203
+Architecture-neutral affirmative categories,MUS,0.9583333333333334
+Architecture-neutral affirmative categories,MWI,0.4500661375661375
+Architecture-neutral affirmative categories,NAM,0.4146825396825397
+Architecture-neutral affirmative categories,NER,0.10317460317460318
+Architecture-neutral affirmative categories,NGA,0.6567460317460317
+Architecture-neutral affirmative categories,RWA,0.75
+Architecture-neutral affirmative categories,SDN,0.14947089947089945
+Architecture-neutral affirmative categories,SEN,0.06084656084656084
+Architecture-neutral affirmative categories,SLE,0.3908730158730158
+Architecture-neutral affirmative categories,SOM,0.1865079365079365
+Architecture-neutral affirmative categories,STP,0.06944444444444443
+Architecture-neutral affirmative categories,SWZ,0.5681216931216931
+Architecture-neutral affirmative categories,SYC,0.484126984126984
+Architecture-neutral affirmative categories,TCD,0.023809523809523808
+Architecture-neutral affirmative categories,TGO,0.5621693121693122
+Architecture-neutral affirmative categories,TZA,0.8333333333333334
+Architecture-neutral affirmative categories,UGA,0.9722222222222223
+Architecture-neutral affirmative categories,ZAF,0.5443121693121693
+Architecture-neutral affirmative categories,ZMB,0.6593915343915344
+Architecture-neutral affirmative categories,ZWE,0.43452380952380953
+Leave out id_auth2,AGO,0.4790013227513228
+Leave out id_auth2,BDI,0.40178571428571425
+Leave out id_auth2,BEN,0.8725198412698413
+Leave out id_auth2,BFA,0.6926256613756614
+Leave out id_auth2,BWA,0.42989417989417994
+Leave out id_auth2,CAF,0.2683531746031746
+Leave out id_auth2,CIV,0.5922619047619048
+Leave out id_auth2,CMR,0.6374007936507936
+Leave out id_auth2,COD,0.26322751322751325
+Leave out id_auth2,COG,0.18154761904761904
+Leave out id_auth2,COM,0.07638888888888888
+Leave out id_auth2,CPV,0.9464285714285715
+Leave out id_auth2,ERI,0.0
+Leave out id_auth2,ETH,0.6254960317460317
+Leave out id_auth2,GAB,0.03571428571428571
+Leave out id_auth2,GHA,0.7685185185185185
+Leave out id_auth2,GIN,0.5219907407407408
+Leave out id_auth2,GMB,0.08465608465608465
+Leave out id_auth2,GNB,0.2911706349206349
+Leave out id_auth2,GNQ,0.1111111111111111
+Leave out id_auth2,KEN,0.6273148148148148
+Leave out id_auth2,LBR,0.3526785714285714
+Leave out id_auth2,LSO,0.24669312169312166
+Leave out id_auth2,MDG,0.6817129629629629
+Leave out id_auth2,MLI,0.2810846560846561
+Leave out id_auth2,MOZ,0.5522486772486772
+Leave out id_auth2,MRT,0.259755291005291
+Leave out id_auth2,MUS,0.8870701058201057
+Leave out id_auth2,MWI,0.3720238095238095
+Leave out id_auth2,NAM,0.34623015873015867
+Leave out id_auth2,NER,0.07936507936507936
+Leave out id_auth2,NGA,0.7334656084656085
+Leave out id_auth2,RWA,0.8452380952380952
+Leave out id_auth2,SDN,0.19973544973544974
+Leave out id_auth2,SEN,0.08597883597883597
+Leave out id_auth2,SLE,0.33581349206349204
+Leave out id_auth2,SOM,0.1626984126984127
+Leave out id_auth2,STP,0.06944444444444443
+Leave out id_auth2,SWZ,0.5884589947089947
+Leave out id_auth2,SYC,0.5823412698412698
+Leave out id_auth2,TCD,0.011904761904761904
+Leave out id_auth2,TGO,0.550760582010582
+Leave out id_auth2,TZA,1.0
+Leave out id_auth2,UGA,0.8986441798941799
+Leave out id_auth2,ZAF,0.5291005291005292
+Leave out id_auth2,ZMB,0.7652116402116401
+Leave out id_auth2,ZWE,0.3422619047619048
+Leave out gt_i42,AGO,0.44196428571428575
+Leave out gt_i42,BDI,0.40178571428571425
+Leave out gt_i42,BEN,0.8725198412698413
+Leave out gt_i42,BFA,0.5629960317460317
+Leave out gt_i42,BWA,0.39285714285714285
+Leave out gt_i42,CAF,0.2683531746031746
+Leave out gt_i42,CIV,0.45337301587301587
+Leave out gt_i42,CMR,0.470734126984127
+Leave out gt_i42,COD,0.2261904761904762
+Leave out gt_i42,COG,0.18154761904761904
+Leave out gt_i42,COM,0.07638888888888888
+Leave out gt_i42,CPV,0.9464285714285715
+Leave out gt_i42,ERI,0.0
+Leave out gt_i42,ETH,0.48660714285714285
+Leave out gt_i42,GAB,0.03571428571428571
+Leave out gt_i42,GHA,0.638888888888889
+Leave out gt_i42,GIN,0.4479166666666667
+Leave out gt_i42,GMB,0.047619047619047616
+Leave out gt_i42,GNB,0.2911706349206349
+Leave out gt_i42,GNQ,0.1111111111111111
+Leave out gt_i42,KEN,0.5069444444444445
+Leave out gt_i42,LBR,0.3526785714285714
+Leave out gt_i42,LSO,0.24669312169312166
+Leave out gt_i42,MDG,0.5520833333333334
+Leave out gt_i42,MLI,0.24404761904761904
+Leave out gt_i42,MOZ,0.3855820105820105
+Leave out gt_i42,MRT,0.22271825396825395
+Leave out gt_i42,MUS,0.8870701058201057
+Leave out gt_i42,MWI,0.3349867724867725
+Leave out gt_i42,NAM,0.34623015873015867
+Leave out gt_i42,NER,0.07936507936507936
+Leave out gt_i42,NGA,0.5667989417989419
+Leave out gt_i42,RWA,0.6785714285714285
+Leave out gt_i42,SDN,0.1349206349206349
+Leave out gt_i42,SEN,0.011904761904761904
+Leave out gt_i42,SLE,0.33581349206349204
+Leave out gt_i42,SOM,0.1626984126984127
+Leave out gt_i42,STP,0.06944444444444443
+Leave out gt_i42,SWZ,0.4958664021164021
+Leave out gt_i42,SYC,0.4156746031746031
+Leave out gt_i42,TCD,0.011904761904761904
+Leave out gt_i42,TGO,0.46742724867724866
+Leave out gt_i42,TZA,0.8333333333333334
+Leave out gt_i42,UGA,0.8986441798941799
+Leave out gt_i42,ZAF,0.46428571428571425
+Leave out gt_i42,ZMB,0.6726190476190476
+Leave out gt_i42,ZWE,0.3422619047619048
+Leave out gt_i423,AGO,0.4697420634920635
+Leave out gt_i423,BDI,0.40178571428571425
+Leave out gt_i423,BEN,0.8725198412698413
+Leave out gt_i423,BFA,0.5352182539682541
+Leave out gt_i423,BWA,0.4206349206349207
+Leave out gt_i423,CAF,0.2683531746031746
+Leave out gt_i423,CIV,0.45337301587301587
+Leave out gt_i423,CMR,0.470734126984127
+Leave out gt_i423,COD,0.253968253968254
+Leave out gt_i423,COG,0.18154761904761904
+Leave out gt_i423,COM,0.07638888888888888
+Leave out gt_i423,CPV,0.9464285714285715
+Leave out gt_i423,ERI,0.0
+Leave out gt_i423,ETH,0.48660714285714285
+Leave out gt_i423,GAB,0.03571428571428571
+Leave out gt_i423,GHA,0.6111111111111112
+Leave out gt_i423,GIN,0.4479166666666667
+Leave out gt_i423,GMB,0.07539682539682539
+Leave out gt_i423,GNB,0.2911706349206349
+Leave out gt_i423,GNQ,0.1111111111111111
+Leave out gt_i423,KEN,0.5625
+Leave out gt_i423,LBR,0.3526785714285714
+Leave out gt_i423,LSO,0.24669312169312166
+Leave out gt_i423,MDG,0.5243055555555555
+Leave out gt_i423,MLI,0.2718253968253968
+Leave out gt_i423,MOZ,0.3855820105820105
+Leave out gt_i423,MRT,0.25049603174603174
+Leave out gt_i423,MUS,0.8870701058201057
+Leave out gt_i423,MWI,0.36276455026455023
+Leave out gt_i423,NAM,0.34623015873015867
+Leave out gt_i423,NER,0.07936507936507936
+Leave out gt_i423,NGA,0.5667989417989419
+Leave out gt_i423,RWA,0.6785714285714285
+Leave out gt_i423,SDN,0.07936507936507936
+Leave out gt_i423,SEN,0.06746031746031746
+Leave out gt_i423,SLE,0.33581349206349204
+Leave out gt_i423,SOM,0.1626984126984127
+Leave out gt_i423,STP,0.06944444444444443
+Leave out gt_i423,SWZ,0.4403108465608465
+Leave out gt_i423,SYC,0.4156746031746031
+Leave out gt_i423,TCD,0.011904761904761904
+Leave out gt_i423,TGO,0.4396494708994709
+Leave out gt_i423,TZA,0.8333333333333334
+Leave out gt_i423,UGA,0.8986441798941799
+Leave out gt_i423,ZAF,0.4087301587301588
+Leave out gt_i423,ZMB,0.617063492063492
+Leave out gt_i423,ZWE,0.3422619047619048
+Leave out gt_i424,AGO,0.4697420634920635
+Leave out gt_i424,BDI,0.40178571428571425
+Leave out gt_i424,BEN,0.8725198412698413
+Leave out gt_i424,BFA,0.5352182539682541
+Leave out gt_i424,BWA,0.4206349206349207
+Leave out gt_i424,CAF,0.2683531746031746
+Leave out gt_i424,CIV,0.5367063492063492
+Leave out gt_i424,CMR,0.470734126984127
+Leave out gt_i424,COD,0.253968253968254
+Leave out gt_i424,COG,0.18154761904761904
+Leave out gt_i424,COM,0.07638888888888888
+Leave out gt_i424,CPV,0.9464285714285715
+Leave out gt_i424,ERI,0.0
+Leave out gt_i424,ETH,0.5699404761904762
+Leave out gt_i424,GAB,0.03571428571428571
+Leave out gt_i424,GHA,0.6111111111111112
+Leave out gt_i424,GIN,0.39236111111111116
+Leave out gt_i424,GMB,0.07539682539682539
+Leave out gt_i424,GNB,0.2911706349206349
+Leave out gt_i424,GNQ,0.1111111111111111
+Leave out gt_i424,KEN,0.5902777777777778
+Leave out gt_i424,LBR,0.3526785714285714
+Leave out gt_i424,LSO,0.24669312169312166
+Leave out gt_i424,MDG,0.5243055555555555
+Leave out gt_i424,MLI,0.2718253968253968
+Leave out gt_i424,MOZ,0.3855820105820105
+Leave out gt_i424,MRT,0.25049603174603174
+Leave out gt_i424,MUS,0.8870701058201057
+Leave out gt_i424,MWI,0.36276455026455023
+Leave out gt_i424,NAM,0.34623015873015867
+Leave out gt_i424,NER,0.07936507936507936
+Leave out gt_i424,NGA,0.5667989417989419
+Leave out gt_i424,RWA,0.6785714285714285
+Leave out gt_i424,SDN,0.16269841269841268
+Leave out gt_i424,SEN,0.06746031746031746
+Leave out gt_i424,SLE,0.33581349206349204
+Leave out gt_i424,SOM,0.1626984126984127
+Leave out gt_i424,STP,0.06944444444444443
+Leave out gt_i424,SWZ,0.4403108465608465
+Leave out gt_i424,SYC,0.4156746031746031
+Leave out gt_i424,TCD,0.011904761904761904
+Leave out gt_i424,TGO,0.4118716931216931
+Leave out gt_i424,TZA,0.8333333333333334
+Leave out gt_i424,UGA,0.8986441798941799
+Leave out gt_i424,ZAF,0.4920634920634921
+Leave out gt_i424,ZMB,0.617063492063492
+Leave out gt_i424,ZWE,0.3422619047619048
+Leave out gt_i6,AGO,0.4327050264550265
+Leave out gt_i6,BDI,0.40178571428571425
+Leave out gt_i6,BEN,0.8447420634920636
+Leave out gt_i6,BFA,0.5305886243386243
+Leave out gt_i6,BWA,0.3974867724867725
+Leave out gt_i6,CAF,0.2544642857142857
+Leave out gt_i6,CIV,0.4672619047619047
+Leave out gt_i6,CMR,0.4568452380952381
+Leave out gt_i6,COD,0.24470899470899474
+Leave out gt_i6,COG,0.18154761904761904
+Leave out gt_i6,COM,0.07638888888888888
+Leave out gt_i6,CPV,0.9325396825396824
+Leave out gt_i6,ERI,0.0
+Leave out gt_i6,ETH,0.5004960317460317
+Leave out gt_i6,GAB,0.03571428571428571
+Leave out gt_i6,GHA,0.6064814814814815
+Leave out gt_i6,GIN,0.41550925925925924
+Leave out gt_i6,GMB,0.06613756613756613
+Leave out gt_i6,GNB,0.3050595238095238
+Leave out gt_i6,GNQ,0.08333333333333333
+Leave out gt_i6,KEN,0.5393518518518519
+Leave out gt_i6,LBR,0.3665674603174603
+Leave out gt_i6,LSO,0.22817460317460317
+Leave out gt_i6,MDG,0.5196759259259259
+Leave out gt_i6,MLI,0.26256613756613756
+Leave out gt_i6,MOZ,0.36706349206349204
+Leave out gt_i6,MRT,0.21345899470899474
+Leave out gt_i6,MUS,0.8546626984126983
+Leave out gt_i6,MWI,0.3072089947089947
+Leave out gt_i6,NAM,0.31845238095238093
+Leave out gt_i6,NER,0.023809523809523808
+Leave out gt_i6,NGA,0.5436507936507936
+Leave out gt_i6,RWA,0.6646825396825397
+Leave out gt_i6,SDN,0.09788359788359786
+Leave out gt_i6,SEN,0.04894179894179893
+Leave out gt_i6,SLE,0.30803571428571425
+Leave out gt_i6,SOM,0.1488095238095238
+Leave out gt_i6,STP,0.013888888888888888
+Leave out gt_i6,SWZ,0.46345899470899465
+Leave out gt_i6,SYC,0.3601190476190476
+Leave out gt_i6,TCD,0.011904761904761904
+Leave out gt_i6,TGO,0.40724206349206343
+Leave out gt_i6,TZA,0.8333333333333334
+Leave out gt_i6,UGA,0.8893849206349206
+Leave out gt_i6,ZAF,0.4411375661375661
+Leave out gt_i6,ZMB,0.6355820105820106
+Leave out gt_i6,ZWE,0.3422619047619048
+Leave out gt_i66,AGO,0.4327050264550265
+Leave out gt_i66,BDI,0.40178571428571425
+Leave out gt_i66,BEN,0.8447420634920636
+Leave out gt_i66,BFA,0.5305886243386243
+Leave out gt_i66,BWA,0.3974867724867725
+Leave out gt_i66,CAF,0.2544642857142857
+Leave out gt_i66,CIV,0.4672619047619047
+Leave out gt_i66,CMR,0.4568452380952381
+Leave out gt_i66,COD,0.24470899470899474
+Leave out gt_i66,COG,0.18154761904761904
+Leave out gt_i66,COM,0.07638888888888888
+Leave out gt_i66,CPV,0.9325396825396824
+Leave out gt_i66,ERI,0.0
+Leave out gt_i66,ETH,0.5004960317460317
+Leave out gt_i66,GAB,0.03571428571428571
+Leave out gt_i66,GHA,0.6064814814814815
+Leave out gt_i66,GIN,0.41550925925925924
+Leave out gt_i66,GMB,0.06613756613756613
+Leave out gt_i66,GNB,0.26339285714285715
+Leave out gt_i66,GNQ,0.08333333333333333
+Leave out gt_i66,KEN,0.5393518518518519
+Leave out gt_i66,LBR,0.32490079365079366
+Leave out gt_i66,LSO,0.2837301587301587
+Leave out gt_i66,MDG,0.5196759259259259
+Leave out gt_i66,MLI,0.30423280423280424
+Leave out gt_i66,MOZ,0.4226190476190476
+Leave out gt_i66,MRT,0.2551256613756614
+Leave out gt_i66,MUS,0.910218253968254
+Leave out gt_i66,MWI,0.36276455026455023
+Leave out gt_i66,NAM,0.40178571428571425
+Leave out gt_i66,NER,0.10714285714285714
+Leave out gt_i66,NGA,0.5714285714285715
+Leave out gt_i66,RWA,0.6646825396825397
+Leave out gt_i66,SDN,0.13955026455026454
+Leave out gt_i66,SEN,0.04894179894179893
+Leave out gt_i66,SLE,0.30803571428571425
+Leave out gt_i66,SOM,0.1488095238095238
+Leave out gt_i66,STP,0.09722222222222222
+Leave out gt_i66,SWZ,0.4495701058201058
+Leave out gt_i66,SYC,0.44345238095238093
+Leave out gt_i66,TCD,0.011904761904761904
+Leave out gt_i66,TGO,0.462797619047619
+Leave out gt_i66,TZA,0.8333333333333334
+Leave out gt_i66,UGA,0.9171626984126985
+Leave out gt_i66,ZAF,0.4411375661375661
+Leave out gt_i66,ZMB,0.6355820105820106
+Leave out gt_i66,ZWE,0.3005952380952381
+Leave out gt_i67,AGO,0.5160383597883599
+Leave out gt_i67,BDI,0.40178571428571425
+Leave out gt_i67,BEN,0.9280753968253969
+Leave out gt_i67,BFA,0.572255291005291
+Leave out gt_i67,BWA,0.43915343915343913
+Leave out gt_i67,CAF,0.2961309523809524
+Leave out gt_i67,CIV,0.5089285714285714
+Leave out gt_i67,CMR,0.4985119047619047
+Leave out gt_i67,COD,0.24470899470899474
+Leave out gt_i67,COG,0.18154761904761904
+Leave out gt_i67,COM,0.07638888888888888
+Leave out gt_i67,CPV,0.9742063492063492
+Leave out gt_i67,ERI,0.0
+Leave out gt_i67,ETH,0.5421626984126984
+Leave out gt_i67,GAB,0.03571428571428571
+Leave out gt_i67,GHA,0.6481481481481481
+Leave out gt_i67,GIN,0.4571759259259259
+Leave out gt_i67,GMB,0.06613756613756613
+Leave out gt_i67,GNB,0.3050595238095238
+Leave out gt_i67,GNQ,0.16666666666666666
+Leave out gt_i67,KEN,0.5810185185185185
+Leave out gt_i67,LBR,0.3665674603174603
+Leave out gt_i67,LSO,0.22817460317460317
+Leave out gt_i67,MDG,0.5613425925925926
+Leave out gt_i67,MLI,0.2208994708994709
+Leave out gt_i67,MOZ,0.36706349206349204
+Leave out gt_i67,MRT,0.2551256613756614
+Leave out gt_i67,MUS,0.896329365079365
+Leave out gt_i67,MWI,0.3905423280423281
+Leave out gt_i67,NAM,0.31845238095238093
+Leave out gt_i67,NER,0.10714285714285714
+Leave out gt_i67,NGA,0.5853174603174603
+Leave out gt_i67,RWA,0.7063492063492064
+Leave out gt_i67,SDN,0.13955026455026454
+Leave out gt_i67,SEN,0.04894179894179893
+Leave out gt_i67,SLE,0.3913690476190476
+Leave out gt_i67,SOM,0.19047619047619047
+Leave out gt_i67,STP,0.09722222222222222
+Leave out gt_i67,SWZ,0.46345899470899465
+Leave out gt_i67,SYC,0.44345238095238093
+Leave out gt_i67,TCD,0.011904761904761904
+Leave out gt_i67,TGO,0.44890873015873006
+Leave out gt_i67,TZA,0.8333333333333334
+Leave out gt_i67,UGA,0.8893849206349206
+Leave out gt_i67,ZAF,0.4828042328042328
+Leave out gt_i67,ZMB,0.6355820105820106
+Leave out gt_i67,ZWE,0.38392857142857145
+Leave out gt_i22,AGO,0.45701058201058203
+Leave out gt_i22,BDI,0.3948412698412698
+Leave out gt_i22,BEN,0.869047619047619
+Leave out gt_i22,BFA,0.541005291005291
+Leave out gt_i22,BWA,0.4252645502645503
+Leave out gt_i22,CAF,0.24404761904761904
+Leave out gt_i22,CIV,0.47420634920634924
+Leave out gt_i22,CMR,0.4464285714285714
+Leave out gt_i22,COD,0.24470899470899474
+Leave out gt_i22,COG,0.17460317460317462
+Leave out gt_i22,COM,0.05555555555555555
+Leave out gt_i22,CPV,0.9464285714285715
+Leave out gt_i22,ERI,0.0
+Leave out gt_i22,ETH,0.503968253968254
+Leave out gt_i22,GAB,0.03571428571428571
+Leave out gt_i22,GHA,0.6203703703703703
+Leave out gt_i22,GIN,0.4398148148148148
+Leave out gt_i22,GMB,0.06613756613756613
+Leave out gt_i22,GNB,0.2876984126984127
+Leave out gt_i22,GNQ,0.1111111111111111
+Leave out gt_i22,KEN,0.5462962962962963
+Leave out gt_i22,LBR,0.34920634920634913
+Leave out gt_i22,LSO,0.24669312169312166
+Leave out gt_i22,MDG,0.5231481481481481
+Leave out gt_i22,MLI,0.24867724867724864
+Leave out gt_i22,MOZ,0.3855820105820105
+Leave out gt_i22,MRT,0.23082010582010581
+Leave out gt_i22,MUS,0.8835978835978836
+Leave out gt_i22,MWI,0.37433862433862436
+Leave out gt_i22,NAM,0.33928571428571425
+Leave out gt_i22,NER,0.07936507936507936
+Leave out gt_i22,NGA,0.5529100529100529
+Leave out gt_i22,RWA,0.6785714285714285
+Leave out gt_i22,SDN,0.12566137566137567
+Leave out gt_i22,SEN,0.04894179894179893
+Leave out gt_i22,SLE,0.32539682539682535
+Leave out gt_i22,SOM,0.1626984126984127
+Leave out gt_i22,STP,0.06944444444444443
+Leave out gt_i22,SWZ,0.4484126984126984
+Leave out gt_i22,SYC,0.4087301587301588
+Leave out gt_i22,TCD,0.011904761904761904
+Leave out gt_i22,TGO,0.4292328042328042
+Leave out gt_i22,TZA,0.8333333333333334
+Leave out gt_i22,UGA,0.8882275132275131
+Leave out gt_i22,ZAF,0.4272486772486772
+Leave out gt_i22,ZMB,0.6355820105820106
+Leave out gt_i22,ZWE,0.3353174603174603
+Leave out gt_i222,AGO,0.45701058201058203
+Leave out gt_i222,BDI,0.4226190476190476
+Leave out gt_i222,BEN,0.869047619047619
+Leave out gt_i222,BFA,0.541005291005291
+Leave out gt_i222,BWA,0.3974867724867725
+Leave out gt_i222,CAF,0.24404761904761904
+Leave out gt_i222,CIV,0.501984126984127
+Leave out gt_i222,CMR,0.47420634920634924
+Leave out gt_i222,COD,0.24470899470899474
+Leave out gt_i222,COG,0.17460317460317462
+Leave out gt_i222,COM,0.08333333333333333
+Leave out gt_i222,CPV,0.9464285714285715
+Leave out gt_i222,ERI,0.0
+Leave out gt_i222,ETH,0.5317460317460317
+Leave out gt_i222,GAB,0.03571428571428571
+Leave out gt_i222,GHA,0.6203703703703703
+Leave out gt_i222,GIN,0.41203703703703703
+Leave out gt_i222,GMB,0.06613756613756613
+Leave out gt_i222,GNB,0.2876984126984127
+Leave out gt_i222,GNQ,0.1111111111111111
+Leave out gt_i222,KEN,0.5740740740740741
+Leave out gt_i222,LBR,0.34920634920634913
+Leave out gt_i222,LSO,0.24669312169312166
+Leave out gt_i222,MDG,0.5231481481481481
+Leave out gt_i222,MLI,0.27645502645502645
+Leave out gt_i222,MOZ,0.3855820105820105
+Leave out gt_i222,MRT,0.2585978835978836
+Leave out gt_i222,MUS,0.8835978835978836
+Leave out gt_i222,MWI,0.3465608465608465
+Leave out gt_i222,NAM,0.33928571428571425
+Leave out gt_i222,NER,0.07936507936507936
+Leave out gt_i222,NGA,0.5529100529100529
+Leave out gt_i222,RWA,0.6785714285714285
+Leave out gt_i222,SDN,0.12566137566137567
+Leave out gt_i222,SEN,0.04894179894179893
+Leave out gt_i222,SLE,0.3531746031746032
+Leave out gt_i222,SOM,0.1626984126984127
+Leave out gt_i222,STP,0.06944444444444443
+Leave out gt_i222,SWZ,0.4761904761904762
+Leave out gt_i222,SYC,0.4087301587301588
+Leave out gt_i222,TCD,0.011904761904761904
+Leave out gt_i222,TGO,0.4570105820105819
+Leave out gt_i222,TZA,0.8333333333333334
+Leave out gt_i222,UGA,0.916005291005291
+Leave out gt_i222,ZAF,0.45502645502645506
+Leave out gt_i222,ZMB,0.6355820105820106
+Leave out gt_i222,ZWE,0.36309523809523814
+Leave out gt_i223,AGO,0.4708994708994709
+Leave out gt_i223,BDI,0.3948412698412698
+Leave out gt_i223,BEN,0.8829365079365079
+Leave out gt_i223,BFA,0.5548941798941799
+Leave out gt_i223,BWA,0.4252645502645503
+Leave out gt_i223,CAF,0.2857142857142857
+Leave out gt_i223,CIV,0.47420634920634924
+Leave out gt_i223,CMR,0.4603174603174603
+Leave out gt_i223,COD,0.24470899470899474
+Leave out gt_i223,COG,0.20238095238095236
+Leave out gt_i223,COM,0.08333333333333333
+Leave out gt_i223,CPV,0.9464285714285715
+Leave out gt_i223,ERI,0.0
+Leave out gt_i223,ETH,0.5178571428571429
+Leave out gt_i223,GAB,0.03571428571428571
+Leave out gt_i223,GHA,0.6203703703703703
+Leave out gt_i223,GIN,0.4537037037037037
+Leave out gt_i223,GMB,0.06613756613756613
+Leave out gt_i223,GNB,0.30158730158730157
+Leave out gt_i223,GNQ,0.1111111111111111
+Leave out gt_i223,KEN,0.5462962962962963
+Leave out gt_i223,LBR,0.3630952380952381
+Leave out gt_i223,LSO,0.24669312169312166
+Leave out gt_i223,MDG,0.537037037037037
+Leave out gt_i223,MLI,0.27645502645502645
+Leave out gt_i223,MOZ,0.3855820105820105
+Leave out gt_i223,MRT,0.24470899470899474
+Leave out gt_i223,MUS,0.8974867724867724
+Leave out gt_i223,MWI,0.3465608465608465
+Leave out gt_i223,NAM,0.36706349206349204
+Leave out gt_i223,NER,0.07936507936507936
+Leave out gt_i223,NGA,0.6084656084656085
+Leave out gt_i223,RWA,0.6785714285714285
+Leave out gt_i223,SDN,0.12566137566137567
+Leave out gt_i223,SEN,0.04894179894179893
+Leave out gt_i223,SLE,0.33928571428571425
+Leave out gt_i223,SOM,0.1626984126984127
+Leave out gt_i223,STP,0.06944444444444443
+Leave out gt_i223,SWZ,0.46230158730158727
+Leave out gt_i223,SYC,0.43650793650793646
+Leave out gt_i223,TCD,0.011904761904761904
+Leave out gt_i223,TGO,0.4431216931216931
+Leave out gt_i223,TZA,0.8333333333333334
+Leave out gt_i223,UGA,0.9021164021164022
+Leave out gt_i223,ZAF,0.45502645502645506
+Leave out gt_i223,ZMB,0.6355820105820106
+Leave out gt_i223,ZWE,0.3353174603174603
+Leave out gt_i224,AGO,0.45701058201058203
+Leave out gt_i224,BDI,0.3948412698412698
+Leave out gt_i224,BEN,0.869047619047619
+Leave out gt_i224,BFA,0.541005291005291
+Leave out gt_i224,BWA,0.3974867724867725
+Leave out gt_i224,CAF,0.2996031746031746
+Leave out gt_i224,CIV,0.47420634920634924
+Leave out gt_i224,CMR,0.501984126984127
+Leave out gt_i224,COD,0.24470899470899474
+Leave out gt_i224,COG,0.17460317460317462
+Leave out gt_i224,COM,0.08333333333333333
+Leave out gt_i224,CPV,0.9464285714285715
+Leave out gt_i224,ERI,0.0
+Leave out gt_i224,ETH,0.503968253968254
+Leave out gt_i224,GAB,0.03571428571428571
+Leave out gt_i224,GHA,0.6203703703703703
+Leave out gt_i224,GIN,0.41203703703703703
+Leave out gt_i224,GMB,0.06613756613756613
+Leave out gt_i224,GNB,0.2876984126984127
+Leave out gt_i224,GNQ,0.1111111111111111
+Leave out gt_i224,KEN,0.5462962962962963
+Leave out gt_i224,LBR,0.34920634920634913
+Leave out gt_i224,LSO,0.24669312169312166
+Leave out gt_i224,MDG,0.5509259259259259
+Leave out gt_i224,MLI,0.24867724867724864
+Leave out gt_i224,MOZ,0.3855820105820105
+Leave out gt_i224,MRT,0.23082010582010581
+Leave out gt_i224,MUS,0.8835978835978836
+Leave out gt_i224,MWI,0.3465608465608465
+Leave out gt_i224,NAM,0.33928571428571425
+Leave out gt_i224,NER,0.07936507936507936
+Leave out gt_i224,NGA,0.5529100529100529
+Leave out gt_i224,RWA,0.6785714285714285
+Leave out gt_i224,SDN,0.12566137566137567
+Leave out gt_i224,SEN,0.04894179894179893
+Leave out gt_i224,SLE,0.32539682539682535
+Leave out gt_i224,SOM,0.1626984126984127
+Leave out gt_i224,STP,0.06944444444444443
+Leave out gt_i224,SWZ,0.4484126984126984
+Leave out gt_i224,SYC,0.4087301587301588
+Leave out gt_i224,TCD,0.011904761904761904
+Leave out gt_i224,TGO,0.4292328042328042
+Leave out gt_i224,TZA,0.8333333333333334
+Leave out gt_i224,UGA,0.8882275132275131
+Leave out gt_i224,ZAF,0.4828042328042328
+Leave out gt_i224,ZMB,0.6355820105820106
+Leave out gt_i224,ZWE,0.3353174603174603
+Leave out gt_i2,AGO,0.45492724867724865
+Leave out gt_i2,BDI,0.41011904761904755
+Leave out gt_i2,BEN,0.8697420634920635
+Leave out gt_i2,BFA,0.5528108465608466
+Leave out gt_i2,BWA,0.39193121693121696
+Leave out gt_i2,CAF,0.2683531746031746
+Leave out gt_i2,CIV,0.4672619047619047
+Leave out gt_i2,CMR,0.470734126984127
+Leave out gt_i2,COD,0.24470899470899474
+Leave out gt_i2,COG,0.18154761904761904
+Leave out gt_i2,COM,0.05416666666666667
+Leave out gt_i2,CPV,0.9436507936507937
+Leave out gt_i2,ERI,0.0
+Leave out gt_i2,ETH,0.49494047619047615
+Leave out gt_i2,GAB,0.03571428571428571
+Leave out gt_i2,GHA,0.6037037037037037
+Leave out gt_i2,GIN,0.42939814814814814
+Leave out gt_i2,GMB,0.06613756613756613
+Leave out gt_i2,GNB,0.2911706349206349
+Leave out gt_i2,GNQ,0.1111111111111111
+Leave out gt_i2,KEN,0.5421296296296296
+Leave out gt_i2,LBR,0.35545634920634916
+Leave out gt_i2,LSO,0.2439153439153439
+Leave out gt_i2,MDG,0.555787037037037
+Leave out gt_i2,MLI,0.26256613756613756
+Leave out gt_i2,MOZ,0.39391534391534383
+Leave out gt_i2,MRT,0.24123677248677247
+Leave out gt_i2,MUS,0.8842923280423282
+Leave out gt_i2,MWI,0.34794973544973545
+Leave out gt_i2,NAM,0.3545634920634921
+Leave out gt_i2,NER,0.07936507936507936
+Leave out gt_i2,NGA,0.5501322751322751
+Leave out gt_i2,RWA,0.6674603174603174
+Leave out gt_i2,SDN,0.12566137566137567
+Leave out gt_i2,SEN,0.04894179894179893
+Leave out gt_i2,SLE,0.32748015873015873
+Leave out gt_i2,SOM,0.1626984126984127
+Leave out gt_i2,STP,0.07222222222222223
+Leave out gt_i2,SWZ,0.46716269841269836
+Leave out gt_i2,SYC,0.4156746031746031
+Leave out gt_i2,TCD,0.011904761904761904
+Leave out gt_i2,TGO,0.43409391534391534
+Leave out gt_i2,TZA,0.8333333333333334
+Leave out gt_i2,UGA,0.8930886243386243
+Leave out gt_i2,ZAF,0.443915343915344
+Leave out gt_i2,ZMB,0.6439153439153439
+Leave out gt_i2,ZWE,0.31726190476190474
+Leave out gt_i24,AGO,0.4715939153439153
+Leave out gt_i24,BDI,0.41011904761904755
+Leave out gt_i24,BEN,0.8864087301587302
+Leave out gt_i24,BFA,0.5528108465608466
+Leave out gt_i24,BWA,0.4085978835978836
+Leave out gt_i24,CAF,0.2683531746031746
+Leave out gt_i24,CIV,0.48392857142857143
+Leave out gt_i24,CMR,0.470734126984127
+Leave out gt_i24,COD,0.24470899470899474
+Leave out gt_i24,COG,0.18154761904761904
+Leave out gt_i24,COM,0.07083333333333333
+Leave out gt_i24,CPV,0.9436507936507937
+Leave out gt_i24,ERI,0.0
+Leave out gt_i24,ETH,0.5116071428571428
+Leave out gt_i24,GAB,0.03571428571428571
+Leave out gt_i24,GHA,0.6203703703703703
+Leave out gt_i24,GIN,0.42939814814814814
+Leave out gt_i24,GMB,0.06613756613756613
+Leave out gt_i24,GNB,0.2911706349206349
+Leave out gt_i24,GNQ,0.1111111111111111
+Leave out gt_i24,KEN,0.5587962962962963
+Leave out gt_i24,LBR,0.35545634920634916
+Leave out gt_i24,LSO,0.2439153439153439
+Leave out gt_i24,MDG,0.555787037037037
+Leave out gt_i24,MLI,0.26256613756613756
+Leave out gt_i24,MOZ,0.39391534391534383
+Leave out gt_i24,MRT,0.24123677248677247
+Leave out gt_i24,MUS,0.9009589947089948
+Leave out gt_i24,MWI,0.36461640211640206
+Leave out gt_i24,NAM,0.3545634920634921
+Leave out gt_i24,NER,0.07936507936507936
+Leave out gt_i24,NGA,0.5834656084656085
+Leave out gt_i24,RWA,0.6674603174603174
+Leave out gt_i24,SDN,0.12566137566137567
+Leave out gt_i24,SEN,0.04894179894179893
+Leave out gt_i24,SLE,0.3441468253968254
+Leave out gt_i24,SOM,0.1626984126984127
+Leave out gt_i24,STP,0.07222222222222223
+Leave out gt_i24,SWZ,0.46716269841269836
+Leave out gt_i24,SYC,0.4156746031746031
+Leave out gt_i24,TCD,0.011904761904761904
+Leave out gt_i24,TGO,0.43409391534391534
+Leave out gt_i24,TZA,0.8333333333333334
+Leave out gt_i24,UGA,0.909755291005291
+Leave out gt_i24,ZAF,0.4605820105820106
+Leave out gt_i24,ZMB,0.6605820105820106
+Leave out gt_i24,ZWE,0.3339285714285714
+Leave out gt_i3,AGO,0.45492724867724865
+Leave out gt_i3,BDI,0.41011904761904755
+Leave out gt_i3,BEN,0.8697420634920635
+Leave out gt_i3,BFA,0.5194775132275132
+Leave out gt_i3,BWA,0.4085978835978836
+Leave out gt_i3,CAF,0.2683531746031746
+Leave out gt_i3,CIV,0.48392857142857143
+Leave out gt_i3,CMR,0.470734126984127
+Leave out gt_i3,COD,0.24470899470899474
+Leave out gt_i3,COG,0.18154761904761904
+Leave out gt_i3,COM,0.08750000000000001
+Leave out gt_i3,CPV,0.9603174603174603
+Leave out gt_i3,ERI,0.0
+Leave out gt_i3,ETH,0.49494047619047615
+Leave out gt_i3,GAB,0.03571428571428571
+Leave out gt_i3,GHA,0.6037037037037037
+Leave out gt_i3,GIN,0.42939814814814814
+Leave out gt_i3,GMB,0.06613756613756613
+Leave out gt_i3,GNB,0.2911706349206349
+Leave out gt_i3,GNQ,0.1111111111111111
+Leave out gt_i3,KEN,0.5421296296296296
+Leave out gt_i3,LBR,0.35545634920634916
+Leave out gt_i3,LSO,0.2439153439153439
+Leave out gt_i3,MDG,0.5224537037037037
+Leave out gt_i3,MLI,0.26256613756613756
+Leave out gt_i3,MOZ,0.36058201058201056
+Leave out gt_i3,MRT,0.24123677248677247
+Leave out gt_i3,MUS,0.8842923280423282
+Leave out gt_i3,MWI,0.36461640211640206
+Leave out gt_i3,NAM,0.3545634920634921
+Leave out gt_i3,NER,0.07936507936507936
+Leave out gt_i3,NGA,0.5501322751322751
+Leave out gt_i3,RWA,0.7007936507936509
+Leave out gt_i3,SDN,0.12566137566137567
+Leave out gt_i3,SEN,0.04894179894179893
+Leave out gt_i3,SLE,0.32748015873015873
+Leave out gt_i3,SOM,0.1626984126984127
+Leave out gt_i3,STP,0.05555555555555555
+Leave out gt_i3,SWZ,0.43382936507936504
+Leave out gt_i3,SYC,0.4156746031746031
+Leave out gt_i3,TCD,0.011904761904761904
+Leave out gt_i3,TGO,0.43409391534391534
+Leave out gt_i3,TZA,0.8333333333333334
+Leave out gt_i3,UGA,0.8930886243386243
+Leave out gt_i3,ZAF,0.443915343915344
+Leave out gt_i3,ZMB,0.6272486772486773
+Leave out gt_i3,ZWE,0.3505952380952381
+Leave out gt_i34,AGO,0.4715939153439153
+Leave out gt_i34,BDI,0.41011904761904755
+Leave out gt_i34,BEN,0.8697420634920635
+Leave out gt_i34,BFA,0.5361441798941798
+Leave out gt_i34,BWA,0.4085978835978836
+Leave out gt_i34,CAF,0.2683531746031746
+Leave out gt_i34,CIV,0.48392857142857143
+Leave out gt_i34,CMR,0.470734126984127
+Leave out gt_i34,COD,0.24470899470899474
+Leave out gt_i34,COG,0.18154761904761904
+Leave out gt_i34,COM,0.08750000000000001
+Leave out gt_i34,CPV,0.9436507936507937
+Leave out gt_i34,ERI,0.0
+Leave out gt_i34,ETH,0.5282738095238095
+Leave out gt_i34,GAB,0.03571428571428571
+Leave out gt_i34,GHA,0.6203703703703703
+Leave out gt_i34,GIN,0.42939814814814814
+Leave out gt_i34,GMB,0.06613756613756613
+Leave out gt_i34,GNB,0.2911706349206349
+Leave out gt_i34,GNQ,0.1111111111111111
+Leave out gt_i34,KEN,0.5587962962962963
+Leave out gt_i34,LBR,0.35545634920634916
+Leave out gt_i34,LSO,0.2439153439153439
+Leave out gt_i34,MDG,0.5224537037037037
+Leave out gt_i34,MLI,0.26256613756613756
+Leave out gt_i34,MOZ,0.3772486772486772
+Leave out gt_i34,MRT,0.24123677248677247
+Leave out gt_i34,MUS,0.8842923280423282
+Leave out gt_i34,MWI,0.36461640211640206
+Leave out gt_i34,NAM,0.3545634920634921
+Leave out gt_i34,NER,0.07936507936507936
+Leave out gt_i34,NGA,0.5501322751322751
+Leave out gt_i34,RWA,0.7007936507936509
+Leave out gt_i34,SDN,0.12566137566137567
+Leave out gt_i34,SEN,0.04894179894179893
+Leave out gt_i34,SLE,0.3441468253968254
+Leave out gt_i34,SOM,0.1626984126984127
+Leave out gt_i34,STP,0.07222222222222223
+Leave out gt_i34,SWZ,0.45049603174603164
+Leave out gt_i34,SYC,0.4156746031746031
+Leave out gt_i34,TCD,0.011904761904761904
+Leave out gt_i34,TGO,0.43409391534391534
+Leave out gt_i34,TZA,0.8333333333333334
+Leave out gt_i34,UGA,0.909755291005291
+Leave out gt_i34,ZAF,0.4605820105820106
+Leave out gt_i34,ZMB,0.6272486772486773
+Leave out gt_i34,ZWE,0.3505952380952381
+Leave out gt_i4,AGO,0.45492724867724865
+Leave out gt_i4,BDI,0.3767857142857143
+Leave out gt_i4,BEN,0.8697420634920635
+Leave out gt_i4,BFA,0.5528108465608466
+Leave out gt_i4,BWA,0.4252645502645503
+Leave out gt_i4,CAF,0.2683531746031746
+Leave out gt_i4,CIV,0.48392857142857143
+Leave out gt_i4,CMR,0.470734126984127
+Leave out gt_i4,COD,0.24470899470899474
+Leave out gt_i4,COG,0.18154761904761904
+Leave out gt_i4,COM,0.07083333333333333
+Leave out gt_i4,CPV,0.9436507936507937
+Leave out gt_i4,ERI,0.0
+Leave out gt_i4,ETH,0.5282738095238095
+Leave out gt_i4,GAB,0.03571428571428571
+Leave out gt_i4,GHA,0.6370370370370371
+Leave out gt_i4,GIN,0.42939814814814814
+Leave out gt_i4,GMB,0.06613756613756613
+Leave out gt_i4,GNB,0.2911706349206349
+Leave out gt_i4,GNQ,0.1111111111111111
+Leave out gt_i4,KEN,0.5587962962962963
+Leave out gt_i4,LBR,0.3387896825396825
+Leave out gt_i4,LSO,0.2439153439153439
+Leave out gt_i4,MDG,0.5224537037037037
+Leave out gt_i4,MLI,0.26256613756613756
+Leave out gt_i4,MOZ,0.39391534391534383
+Leave out gt_i4,MRT,0.24123677248677247
+Leave out gt_i4,MUS,0.8842923280423282
+Leave out gt_i4,MWI,0.3312830687830688
+Leave out gt_i4,NAM,0.3212301587301587
+Leave out gt_i4,NER,0.07936507936507936
+Leave out gt_i4,NGA,0.5834656084656085
+Leave out gt_i4,RWA,0.6674603174603174
+Leave out gt_i4,SDN,0.12566137566137567
+Leave out gt_i4,SEN,0.04894179894179893
+Leave out gt_i4,SLE,0.32748015873015873
+Leave out gt_i4,SOM,0.1626984126984127
+Leave out gt_i4,STP,0.07222222222222223
+Leave out gt_i4,SWZ,0.46716269841269836
+Leave out gt_i4,SYC,0.4156746031746031
+Leave out gt_i4,TCD,0.011904761904761904
+Leave out gt_i4,TGO,0.450760582010582
+Leave out gt_i4,TZA,0.8333333333333334
+Leave out gt_i4,UGA,0.8930886243386243
+Leave out gt_i4,ZAF,0.4605820105820106
+Leave out gt_i4,ZMB,0.6272486772486773
+Leave out gt_i4,ZWE,0.3505952380952381
+Leave out gt_i44,AGO,0.45492724867724865
+Leave out gt_i44,BDI,0.39345238095238094
+Leave out gt_i44,BEN,0.8697420634920635
+Leave out gt_i44,BFA,0.5528108465608466
+Leave out gt_i44,BWA,0.4252645502645503
+Leave out gt_i44,CAF,0.2683531746031746
+Leave out gt_i44,CIV,0.48392857142857143
+Leave out gt_i44,CMR,0.470734126984127
+Leave out gt_i44,COD,0.24470899470899474
+Leave out gt_i44,COG,0.18154761904761904
+Leave out gt_i44,COM,0.08750000000000001
+Leave out gt_i44,CPV,0.9436507936507937
+Leave out gt_i44,ERI,0.0
+Leave out gt_i44,ETH,0.5282738095238095
+Leave out gt_i44,GAB,0.03571428571428571
+Leave out gt_i44,GHA,0.6370370370370371
+Leave out gt_i44,GIN,0.42939814814814814
+Leave out gt_i44,GMB,0.06613756613756613
+Leave out gt_i44,GNB,0.2911706349206349
+Leave out gt_i44,GNQ,0.1111111111111111
+Leave out gt_i44,KEN,0.5587962962962963
+Leave out gt_i44,LBR,0.35545634920634916
+Leave out gt_i44,LSO,0.2605820105820105
+Leave out gt_i44,MDG,0.5224537037037037
+Leave out gt_i44,MLI,0.26256613756613756
+Leave out gt_i44,MOZ,0.39391534391534383
+Leave out gt_i44,MRT,0.24123677248677247
+Leave out gt_i44,MUS,0.8842923280423282
+Leave out gt_i44,MWI,0.34794973544973545
+Leave out gt_i44,NAM,0.33789682539682536
+Leave out gt_i44,NER,0.07936507936507936
+Leave out gt_i44,NGA,0.5834656084656085
+Leave out gt_i44,RWA,0.6674603174603174
+Leave out gt_i44,SDN,0.12566137566137567
+Leave out gt_i44,SEN,0.04894179894179893
+Leave out gt_i44,SLE,0.3441468253968254
+Leave out gt_i44,SOM,0.1626984126984127
+Leave out gt_i44,STP,0.07222222222222223
+Leave out gt_i44,SWZ,0.46716269841269836
+Leave out gt_i44,SYC,0.4156746031746031
+Leave out gt_i44,TCD,0.011904761904761904
+Leave out gt_i44,TGO,0.450760582010582
+Leave out gt_i44,TZA,0.8333333333333334
+Leave out gt_i44,UGA,0.8930886243386243
+Leave out gt_i44,ZAF,0.4605820105820106
+Leave out gt_i44,ZMB,0.6272486772486773
+Leave out gt_i44,ZWE,0.3505952380952381
+Leave out gt_i513,AGO,0.4664351851851852
+Leave out gt_i513,BDI,0.40972222222222215
+Leave out gt_i513,BEN,0.8645833333333334
+Leave out gt_i513,BFA,0.5405092592592592
+Leave out gt_i513,BWA,0.40740740740740744
+Leave out gt_i513,CAF,0.2604166666666667
+Leave out gt_i513,CIV,0.4791666666666667
+Leave out gt_i513,CMR,0.46875
+Leave out gt_i513,COD,0.24074074074074073
+Leave out gt_i513,COG,0.17361111111111113
+Leave out gt_i513,COM,0.07638888888888888
+Leave out gt_i513,CPV,0.9444444444444445
+Leave out gt_i513,ERI,0.0
+Leave out gt_i513,ETH,0.5104166666666666
+Leave out gt_i513,GAB,0.027777777777777776
+Leave out gt_i513,GHA,0.6203703703703703
+Leave out gt_i513,GIN,0.42939814814814814
+Leave out gt_i513,GMB,0.06018518518518518
+Leave out gt_i513,GNB,0.2951388888888889
+Leave out gt_i513,GNQ,0.1111111111111111
+Leave out gt_i513,KEN,0.5532407407407407
+Leave out gt_i513,LBR,0.3506944444444444
+Leave out gt_i513,LSO,0.24074074074074073
+Leave out gt_i513,MDG,0.5335648148148148
+Leave out gt_i513,MLI,0.25462962962962965
+Leave out gt_i513,MOZ,0.3796296296296296
+Leave out gt_i513,MRT,0.2372685185185185
+Leave out gt_i513,MUS,0.8831018518518517
+Leave out gt_i513,MWI,0.34953703703703703
+Leave out gt_i513,NAM,0.34027777777777773
+Leave out gt_i513,NER,0.08333333333333333
+Leave out gt_i513,NGA,0.5648148148148149
+Leave out gt_i513,RWA,0.6805555555555557
+Leave out gt_i513,SDN,0.11574074074074074
+Leave out gt_i513,SEN,0.05092592592592592
+Leave out gt_i513,SLE,0.34375
+Leave out gt_i513,SOM,0.1527777777777778
+Leave out gt_i513,STP,0.06944444444444443
+Leave out gt_i513,SWZ,0.454861111111111
+Leave out gt_i513,SYC,0.4236111111111111
+Leave out gt_i513,TCD,0.013888888888888888
+Leave out gt_i513,TGO,0.4456018518518518
+Leave out gt_i513,TZA,0.8333333333333334
+Leave out gt_i513,UGA,0.8946759259259259
+Leave out gt_i513,ZAF,0.4490740740740741
+Leave out gt_i513,ZMB,0.6157407407407407
+Leave out gt_i513,ZWE,0.34027777777777785
+Leave out gt_i77,AGO,0.4664351851851852
+Leave out gt_i77,BDI,0.3958333333333333
+Leave out gt_i77,BEN,0.8645833333333334
+Leave out gt_i77,BFA,0.5405092592592592
+Leave out gt_i77,BWA,0.40740740740740744
+Leave out gt_i77,CAF,0.2604166666666667
+Leave out gt_i77,CIV,0.4791666666666667
+Leave out gt_i77,CMR,0.46875
+Leave out gt_i77,COD,0.24074074074074073
+Leave out gt_i77,COG,0.17361111111111113
+Leave out gt_i77,COM,0.07638888888888888
+Leave out gt_i77,CPV,0.9444444444444445
+Leave out gt_i77,ERI,0.0
+Leave out gt_i77,ETH,0.5104166666666666
+Leave out gt_i77,GAB,0.027777777777777776
+Leave out gt_i77,GHA,0.6203703703703703
+Leave out gt_i77,GIN,0.42939814814814814
+Leave out gt_i77,GMB,0.06018518518518518
+Leave out gt_i77,GNB,0.28124999999999994
+Leave out gt_i77,GNQ,0.1111111111111111
+Leave out gt_i77,KEN,0.5532407407407407
+Leave out gt_i77,LBR,0.3506944444444444
+Leave out gt_i77,LSO,0.24074074074074073
+Leave out gt_i77,MDG,0.5335648148148148
+Leave out gt_i77,MLI,0.25462962962962965
+Leave out gt_i77,MOZ,0.3796296296296296
+Leave out gt_i77,MRT,0.2372685185185185
+Leave out gt_i77,MUS,0.8831018518518517
+Leave out gt_i77,MWI,0.34953703703703703
+Leave out gt_i77,NAM,0.34027777777777773
+Leave out gt_i77,NER,0.06944444444444443
+Leave out gt_i77,NGA,0.5648148148148149
+Leave out gt_i77,RWA,0.6805555555555557
+Leave out gt_i77,SDN,0.12962962962962962
+Leave out gt_i77,SEN,0.05092592592592592
+Leave out gt_i77,SLE,0.3298611111111111
+Leave out gt_i77,SOM,0.16666666666666666
+Leave out gt_i77,STP,0.06944444444444443
+Leave out gt_i77,SWZ,0.46875
+Leave out gt_i77,SYC,0.40972222222222215
+Leave out gt_i77,TCD,0.013888888888888888
+Leave out gt_i77,TGO,0.43171296296296297
+Leave out gt_i77,TZA,0.8333333333333334
+Leave out gt_i77,UGA,0.8946759259259259
+Leave out gt_i77,ZAF,0.4490740740740741
+Leave out gt_i77,ZMB,0.6296296296296297
+Leave out gt_i77,ZWE,0.34027777777777785
+Leave out gt_i88,AGO,0.4664351851851852
+Leave out gt_i88,BDI,0.3958333333333333
+Leave out gt_i88,BEN,0.8645833333333334
+Leave out gt_i88,BFA,0.5405092592592592
+Leave out gt_i88,BWA,0.40740740740740744
+Leave out gt_i88,CAF,0.2604166666666667
+Leave out gt_i88,CIV,0.4791666666666667
+Leave out gt_i88,CMR,0.46875
+Leave out gt_i88,COD,0.24074074074074073
+Leave out gt_i88,COG,0.17361111111111113
+Leave out gt_i88,COM,0.07638888888888888
+Leave out gt_i88,CPV,0.9444444444444445
+Leave out gt_i88,ERI,0.0
+Leave out gt_i88,ETH,0.5104166666666666
+Leave out gt_i88,GAB,0.027777777777777776
+Leave out gt_i88,GHA,0.6203703703703703
+Leave out gt_i88,GIN,0.42939814814814814
+Leave out gt_i88,GMB,0.06018518518518518
+Leave out gt_i88,GNB,0.28124999999999994
+Leave out gt_i88,GNQ,0.1111111111111111
+Leave out gt_i88,KEN,0.5532407407407407
+Leave out gt_i88,LBR,0.3506944444444444
+Leave out gt_i88,LSO,0.24074074074074073
+Leave out gt_i88,MDG,0.5335648148148148
+Leave out gt_i88,MLI,0.25462962962962965
+Leave out gt_i88,MOZ,0.3796296296296296
+Leave out gt_i88,MRT,0.2372685185185185
+Leave out gt_i88,MUS,0.8831018518518517
+Leave out gt_i88,MWI,0.34953703703703703
+Leave out gt_i88,NAM,0.34027777777777773
+Leave out gt_i88,NER,0.06944444444444443
+Leave out gt_i88,NGA,0.5648148148148149
+Leave out gt_i88,RWA,0.6805555555555557
+Leave out gt_i88,SDN,0.11574074074074074
+Leave out gt_i88,SEN,0.05092592592592592
+Leave out gt_i88,SLE,0.3298611111111111
+Leave out gt_i88,SOM,0.16666666666666666
+Leave out gt_i88,STP,0.06944444444444443
+Leave out gt_i88,SWZ,0.454861111111111
+Leave out gt_i88,SYC,0.40972222222222215
+Leave out gt_i88,TCD,0.0
+Leave out gt_i88,TGO,0.43171296296296297
+Leave out gt_i88,TZA,0.8333333333333334
+Leave out gt_i88,UGA,0.8946759259259259
+Leave out gt_i88,ZAF,0.4490740740740741
+Leave out gt_i88,ZMB,0.6296296296296297
+Leave out gt_i88,ZWE,0.34027777777777785
+Leave out gt_i97,AGO,0.4664351851851852
+Leave out gt_i97,BDI,0.40972222222222215
+Leave out gt_i97,BEN,0.8645833333333334
+Leave out gt_i97,BFA,0.5405092592592592
+Leave out gt_i97,BWA,0.40740740740740744
+Leave out gt_i97,CAF,0.2743055555555556
+Leave out gt_i97,CIV,0.4791666666666667
+Leave out gt_i97,CMR,0.46875
+Leave out gt_i97,COD,0.24074074074074073
+Leave out gt_i97,COG,0.1875
+Leave out gt_i97,COM,0.07638888888888888
+Leave out gt_i97,CPV,0.9444444444444445
+Leave out gt_i97,ERI,0.0
+Leave out gt_i97,ETH,0.5104166666666666
+Leave out gt_i97,GAB,0.041666666666666664
+Leave out gt_i97,GHA,0.6203703703703703
+Leave out gt_i97,GIN,0.42939814814814814
+Leave out gt_i97,GMB,0.06018518518518518
+Leave out gt_i97,GNB,0.2951388888888889
+Leave out gt_i97,GNQ,0.1111111111111111
+Leave out gt_i97,KEN,0.5532407407407407
+Leave out gt_i97,LBR,0.3506944444444444
+Leave out gt_i97,LSO,0.24074074074074073
+Leave out gt_i97,MDG,0.5335648148148148
+Leave out gt_i97,MLI,0.26851851851851855
+Leave out gt_i97,MOZ,0.3796296296296296
+Leave out gt_i97,MRT,0.2511574074074074
+Leave out gt_i97,MUS,0.8969907407407408
+Leave out gt_i97,MWI,0.34953703703703703
+Leave out gt_i97,NAM,0.3541666666666667
+Leave out gt_i97,NER,0.08333333333333333
+Leave out gt_i97,NGA,0.5648148148148149
+Leave out gt_i97,RWA,0.6805555555555557
+Leave out gt_i97,SDN,0.12962962962962962
+Leave out gt_i97,SEN,0.037037037037037035
+Leave out gt_i97,SLE,0.34375
+Leave out gt_i97,SOM,0.1527777777777778
+Leave out gt_i97,STP,0.06944444444444443
+Leave out gt_i97,SWZ,0.454861111111111
+Leave out gt_i97,SYC,0.40972222222222215
+Leave out gt_i97,TCD,0.013888888888888888
+Leave out gt_i97,TGO,0.4456018518518518
+Leave out gt_i97,TZA,0.8333333333333334
+Leave out gt_i97,UGA,0.8946759259259259
+Leave out gt_i97,ZAF,0.4490740740740741
+Leave out gt_i97,ZMB,0.6435185185185185
+Leave out gt_i97,ZWE,0.34027777777777785
+Leave out gt_i119,AGO,0.4525462962962963
+Leave out gt_i119,BDI,0.3958333333333333
+Leave out gt_i119,BEN,0.8645833333333334
+Leave out gt_i119,BFA,0.5405092592592592
+Leave out gt_i119,BWA,0.40740740740740744
+Leave out gt_i119,CAF,0.2743055555555556
+Leave out gt_i119,CIV,0.4791666666666667
+Leave out gt_i119,CMR,0.4826388888888889
+Leave out gt_i119,COD,0.24074074074074073
+Leave out gt_i119,COG,0.1875
+Leave out gt_i119,COM,0.07638888888888888
+Leave out gt_i119,CPV,0.9583333333333334
+Leave out gt_i119,ERI,0.0
+Leave out gt_i119,ETH,0.5243055555555556
+Leave out gt_i119,GAB,0.041666666666666664
+Leave out gt_i119,GHA,0.6203703703703703
+Leave out gt_i119,GIN,0.42939814814814814
+Leave out gt_i119,GMB,0.07407407407407407
+Leave out gt_i119,GNB,0.2951388888888889
+Leave out gt_i119,GNQ,0.1111111111111111
+Leave out gt_i119,KEN,0.5532407407407407
+Leave out gt_i119,LBR,0.3506944444444444
+Leave out gt_i119,LSO,0.2546296296296296
+Leave out gt_i119,MDG,0.5196759259259259
+Leave out gt_i119,MLI,0.26851851851851855
+Leave out gt_i119,MOZ,0.39351851851851843
+Leave out gt_i119,MRT,0.2372685185185185
+Leave out gt_i119,MUS,0.8831018518518517
+Leave out gt_i119,MWI,0.3634259259259259
+Leave out gt_i119,NAM,0.34027777777777773
+Leave out gt_i119,NER,0.08333333333333333
+Leave out gt_i119,NGA,0.5648148148148149
+Leave out gt_i119,RWA,0.6666666666666666
+Leave out gt_i119,SDN,0.12962962962962962
+Leave out gt_i119,SEN,0.05092592592592592
+Leave out gt_i119,SLE,0.34375
+Leave out gt_i119,SOM,0.16666666666666666
+Leave out gt_i119,STP,0.06944444444444443
+Leave out gt_i119,SWZ,0.454861111111111
+Leave out gt_i119,SYC,0.40972222222222215
+Leave out gt_i119,TCD,0.013888888888888888
+Leave out gt_i119,TGO,0.43171296296296297
+Leave out gt_i119,TZA,0.8333333333333334
+Leave out gt_i119,UGA,0.9085648148148149
+Leave out gt_i119,ZAF,0.46296296296296297
+Leave out gt_i119,ZMB,0.6435185185185185
+Leave out gt_i119,ZWE,0.3541666666666667
+Leave out gt_i126,AGO,0.43865740740740744
+Leave out gt_i126,BDI,0.40972222222222215
+Leave out gt_i126,BEN,0.892361111111111
+Leave out gt_i126,BFA,0.5543981481481483
+Leave out gt_i126,BWA,0.42129629629629634
+Leave out gt_i126,CAF,0.2743055555555556
+Leave out gt_i126,CIV,0.4791666666666667
+Leave out gt_i126,CMR,0.46875
+Leave out gt_i126,COD,0.25462962962962965
+Leave out gt_i126,COG,0.1875
+Leave out gt_i126,COM,0.07638888888888888
+Leave out gt_i126,CPV,0.9444444444444445
+Leave out gt_i126,ERI,0.0
+Leave out gt_i126,ETH,0.5104166666666666
+Leave out gt_i126,GAB,0.041666666666666664
+Leave out gt_i126,GHA,0.6203703703703703
+Leave out gt_i126,GIN,0.42939814814814814
+Leave out gt_i126,GMB,0.07407407407407407
+Leave out gt_i126,GNB,0.2951388888888889
+Leave out gt_i126,GNQ,0.1111111111111111
+Leave out gt_i126,KEN,0.5532407407407407
+Leave out gt_i126,LBR,0.3506944444444444
+Leave out gt_i126,LSO,0.2546296296296296
+Leave out gt_i126,MDG,0.5335648148148148
+Leave out gt_i126,MLI,0.26851851851851855
+Leave out gt_i126,MOZ,0.39351851851851843
+Leave out gt_i126,MRT,0.2372685185185185
+Leave out gt_i126,MUS,0.8969907407407408
+Leave out gt_i126,MWI,0.34953703703703703
+Leave out gt_i126,NAM,0.3541666666666667
+Leave out gt_i126,NER,0.08333333333333333
+Leave out gt_i126,NGA,0.5648148148148149
+Leave out gt_i126,RWA,0.6805555555555557
+Leave out gt_i126,SDN,0.12962962962962962
+Leave out gt_i126,SEN,0.05092592592592592
+Leave out gt_i126,SLE,0.31597222222222215
+Leave out gt_i126,SOM,0.16666666666666666
+Leave out gt_i126,STP,0.06944444444444443
+Leave out gt_i126,SWZ,0.454861111111111
+Leave out gt_i126,SYC,0.4236111111111111
+Leave out gt_i126,TCD,0.013888888888888888
+Leave out gt_i126,TGO,0.4456018518518518
+Leave out gt_i126,TZA,0.8333333333333334
+Leave out gt_i126,UGA,0.8946759259259259
+Leave out gt_i126,ZAF,0.46296296296296297
+Leave out gt_i126,ZMB,0.6435185185185185
+Leave out gt_i126,ZWE,0.34027777777777785
+Leave out gt_i146,AGO,0.4664351851851852
+Leave out gt_i146,BDI,0.3958333333333333
+Leave out gt_i146,BEN,0.892361111111111
+Leave out gt_i146,BFA,0.5543981481481483
+Leave out gt_i146,BWA,0.42129629629629634
+Leave out gt_i146,CAF,0.2743055555555556
+Leave out gt_i146,CIV,0.4930555555555556
+Leave out gt_i146,CMR,0.46875
+Leave out gt_i146,COD,0.25462962962962965
+Leave out gt_i146,COG,0.1875
+Leave out gt_i146,COM,0.07638888888888888
+Leave out gt_i146,CPV,0.9444444444444445
+Leave out gt_i146,ERI,0.0
+Leave out gt_i146,ETH,0.5243055555555556
+Leave out gt_i146,GAB,0.041666666666666664
+Leave out gt_i146,GHA,0.6203703703703703
+Leave out gt_i146,GIN,0.42939814814814814
+Leave out gt_i146,GMB,0.07407407407407407
+Leave out gt_i146,GNB,0.2951388888888889
+Leave out gt_i146,GNQ,0.1111111111111111
+Leave out gt_i146,KEN,0.5532407407407407
+Leave out gt_i146,LBR,0.3645833333333333
+Leave out gt_i146,LSO,0.2546296296296296
+Leave out gt_i146,MDG,0.5474537037037037
+Leave out gt_i146,MLI,0.26851851851851855
+Leave out gt_i146,MOZ,0.39351851851851843
+Leave out gt_i146,MRT,0.2511574074074074
+Leave out gt_i146,MUS,0.8831018518518517
+Leave out gt_i146,MWI,0.3634259259259259
+Leave out gt_i146,NAM,0.3541666666666667
+Leave out gt_i146,NER,0.08333333333333333
+Leave out gt_i146,NGA,0.5787037037037037
+Leave out gt_i146,RWA,0.6805555555555557
+Leave out gt_i146,SDN,0.12962962962962962
+Leave out gt_i146,SEN,0.05092592592592592
+Leave out gt_i146,SLE,0.34375
+Leave out gt_i146,SOM,0.16666666666666666
+Leave out gt_i146,STP,0.06944444444444443
+Leave out gt_i146,SWZ,0.46875
+Leave out gt_i146,SYC,0.4236111111111111
+Leave out gt_i146,TCD,0.013888888888888888
+Leave out gt_i146,TGO,0.4456018518518518
+Leave out gt_i146,TZA,0.8333333333333334
+Leave out gt_i146,UGA,0.9085648148148149
+Leave out gt_i146,ZAF,0.46296296296296297
+Leave out gt_i146,ZMB,0.6435185185185185
+Leave out gt_i146,ZWE,0.34027777777777785
+Original on explicit-unknown complete cases,BEN,0.8725198412698413
+Original on explicit-unknown complete cases,CPV,0.9464285714285715
+Original on explicit-unknown complete cases,KEN,0.5532407407407407
+Original on explicit-unknown complete cases,MUS,0.8870701058201057
+Original on explicit-unknown complete cases,TZA,0.8333333333333334
+Original on explicit-unknown complete cases,UGA,0.8986441798941799
+Original on explicit-unknown complete cases,ZAF,0.45502645502645506
+Explicit unknowns treated as missing,BEN,0.8725198412698413
+Explicit unknowns treated as missing,CPV,0.9464285714285715
+Explicit unknowns treated as missing,KEN,0.5532407407407407
+Explicit unknowns treated as missing,MUS,0.8870701058201057
+Explicit unknowns treated as missing,TZA,0.8333333333333334
+Explicit unknowns treated as missing,UGA,0.8986441798941799
+Explicit unknowns treated as missing,ZAF,0.45502645502645506
+Original on conservative complete cases,BEN,0.8725198412698413
+Original on conservative complete cases,CPV,0.9464285714285715
+Original on conservative complete cases,MUS,0.8870701058201057
+Original on conservative complete cases,TZA,0.8333333333333334
+Original on conservative complete cases,UGA,0.8986441798941799
+Unknown and No/Unknown treated as missing,BEN,0.8725198412698413
+Unknown and No/Unknown treated as missing,CPV,0.9464285714285715
+Unknown and No/Unknown treated as missing,MUS,0.8870701058201057
+Unknown and No/Unknown treated as missing,TZA,0.8333333333333334
+Unknown and No/Unknown treated as missing,UGA,0.8986441798941799

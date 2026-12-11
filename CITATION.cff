@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this reproducibility bundle alongside the associated paper when its final citation becomes available."
+title: "DPI and administrative integrity in sub-Saharan Africa: reproducibility materials"
+type: software
+authors:
+  - family-names: Ndayipfukamiye
+    given-names: Tharcisse
+version: 0.1.0-pre-submission
+abstract: "Maintained pre-submission reproduction bundle for a conditional conceptual framework and descriptive Rwanda payment diagnostic. The named author identifies the bundle maintainer; it is not the final article authorship statement."
+repository-code: "https://github.com/tharcissustb/dpi-integrity-ssa"

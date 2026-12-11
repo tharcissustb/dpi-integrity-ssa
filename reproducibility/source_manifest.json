@@ -1,0 +1,18 @@
+[
+  {
+    "name": "GTMI_Dec2025.xlsx",
+    "url": "https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset",
+    "sha256": "751fc8e567bcfcbe5002e47c8a84b8605c53b71ad188c7c1323b13ba886c1e25",
+    "bytes": 5421341,
+    "provenance": "Previously retained source copy; revision checks 11 December 2026 do not establish original download time",
+    "included": false
+  },
+  {
+    "name": "EICV7_VUP.pdf",
+    "url": "https://statistics.gov.rw/sites/default/files/documents/2025-07/EICV7_VUP_Thematic_Report__0.pdf",
+    "sha256": "0555f6cf02e91a4b0739d618912a4847035d9948ce75c2bb490c41ffc605b714",
+    "bytes": 1796569,
+    "provenance": "Previously retained source copy; revision checks 11 December 2026 do not establish original download time",
+    "included": false
+  }
+]

@@ -1,0 +1,49 @@
+iso3,country,year,poverty_pct,status,source_id
+AGO,Angola,2018.0,39.3,Latest available observation in 2000-2025,WDI_PIP
+BEN,Benin,2021.0,27.2,Latest available observation in 2000-2025,WDI_PIP
+BWA,Botswana,2015.0,21.4,Latest available observation in 2000-2025,WDI_PIP
+BFA,Burkina Faso,2021.0,42.1,Latest available observation in 2000-2025,WDI_PIP
+BDI,Burundi,2020.0,74.2,Latest available observation in 2000-2025,WDI_PIP
+CPV,Cabo Verde,2015.0,14.6,Latest available observation in 2000-2025,WDI_PIP
+CMR,Cameroon,2021.0,26.7,Latest available observation in 2000-2025,WDI_PIP
+CAF,Central African Republic,2021.0,71.6,Latest available observation in 2000-2025,WDI_PIP
+TCD,Chad,2022.0,39.5,Latest available observation in 2000-2025,WDI_PIP
+COM,Comoros,2024.0,5.1,Latest available observation in 2000-2025,WDI_PIP
+COD,"Congo, Dem. Rep.",2020.0,85.3,Latest available observation in 2000-2025,WDI_PIP
+COG,"Congo, Rep.",2011.0,39.2,Latest available observation in 2000-2025,WDI_PIP
+CIV,Cote d'Ivoire,2021.0,20.8,Latest available observation in 2000-2025,WDI_PIP
+GNQ,Equatorial Guinea,2022.0,8.8,Latest available observation in 2000-2025,WDI_PIP
+ERI,Eritrea,,,No observation in 2000-2025,WDI_PIP
+SWZ,Eswatini,2016.0,44.5,Latest available observation in 2000-2025,WDI_PIP
+ETH,Ethiopia,2021.0,38.6,Latest available observation in 2000-2025,WDI_PIP
+GAB,Gabon,2017.0,3.8,Latest available observation in 2000-2025,WDI_PIP
+GMB,"Gambia, The",2020.0,22.0,Latest available observation in 2000-2025,WDI_PIP
+GHA,Ghana,2016.0,39.0,Latest available observation in 2000-2025,WDI_PIP
+GIN,Guinea,2018.0,11.7,Latest available observation in 2000-2025,WDI_PIP
+GNB,Guinea-Bissau,2021.0,39.9,Latest available observation in 2000-2025,WDI_PIP
+KEN,Kenya,2022.0,45.5,Latest available observation in 2000-2025,WDI_PIP
+LSO,Lesotho,2017.0,41.9,Latest available observation in 2000-2025,WDI_PIP
+LBR,Liberia,2016.0,33.6,Latest available observation in 2000-2025,WDI_PIP
+MDG,Madagascar,2021.0,69.2,Latest available observation in 2000-2025,WDI_PIP
+MWI,Malawi,2019.0,75.4,Latest available observation in 2000-2025,WDI_PIP
+MLI,Mali,2021.0,36.1,Latest available observation in 2000-2025,WDI_PIP
+MRT,Mauritania,2019.0,10.2,Latest available observation in 2000-2025,WDI_PIP
+MUS,Mauritius,2017.0,0.5,Latest available observation in 2000-2025,WDI_PIP
+MOZ,Mozambique,2022.0,81.4,Latest available observation in 2000-2025,WDI_PIP
+NAM,Namibia,2015.0,22.9,Latest available observation in 2000-2025,WDI_PIP
+NER,Niger,2021.0,60.5,Latest available observation in 2000-2025,WDI_PIP
+NGA,Nigeria,2022.0,41.8,Latest available observation in 2000-2025,WDI_PIP
+RWA,Rwanda,2023.0,38.6,Latest available observation in 2000-2025,WDI_PIP
+STP,Sao Tome and Principe,2017.0,13.0,Latest available observation in 2000-2025,WDI_PIP
+SEN,Senegal,2021.0,17.9,Latest available observation in 2000-2025,WDI_PIP
+SYC,Seychelles,2018.0,0.7,Latest available observation in 2000-2025,WDI_PIP
+SLE,Sierra Leone,2018.0,41.5,Latest available observation in 2000-2025,WDI_PIP
+SOM,"Somalia, Fed. Rep.",,,No observation in 2000-2025,WDI_PIP
+ZAF,South Africa,2022.0,17.4,Latest available observation in 2000-2025,WDI_PIP
+SSD,South Sudan,2016.0,76.5,Latest available observation in 2000-2025,WDI_PIP
+SDN,Sudan,2014.0,10.1,Latest available observation in 2000-2025,WDI_PIP
+TZA,Tanzania,2018.0,51.3,Latest available observation in 2000-2025,WDI_PIP
+TGO,Togo,2021.0,34.7,Latest available observation in 2000-2025,WDI_PIP
+UGA,Uganda,2019.0,59.8,Latest available observation in 2000-2025,WDI_PIP
+ZMB,Zambia,2022.0,71.7,Latest available observation in 2000-2025,WDI_PIP
+ZWE,Zimbabwe,2019.0,49.2,Latest available observation in 2000-2025,WDI_PIP

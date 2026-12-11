@@ -1,0 +1,241 @@
+iso3,country,year,indicator,label,raw_response,display_status,source_mode,source_excel_row,source_id
+AGO,Angola,2025,I-1,Government cloud,0,No / unknown,S,16,GTMI2025
+AGO,Angola,2025,I-3,Interoperability framework,2,Yes,S,16,GTMI2025
+AGO,Angola,2025,I-4,Government service bus,2,Yes,S,16,GTMI2025
+AGO,Angola,2025,I-22,e-Payment services,2,Yes,S,16,GTMI2025
+AGO,Angola,2025,I-26,Digital ID for online services,0,No / unknown,S,16,GTMI2025
+BEN,Benin,2025,I-1,Government cloud,0,No / unknown,S,58,GTMI2025
+BEN,Benin,2025,I-3,Interoperability framework,2,Yes,S,58,GTMI2025
+BEN,Benin,2025,I-4,Government service bus,2,Yes,S,58,GTMI2025
+BEN,Benin,2025,I-22,e-Payment services,2,Yes,S,58,GTMI2025
+BEN,Benin,2025,I-26,Digital ID for online services,1,Yes,S,58,GTMI2025
+BWA,Botswana,2025,I-1,Government cloud,0,No / unknown,S,70,GTMI2025
+BWA,Botswana,2025,I-3,Interoperability framework,1,Intermediate,S,70,GTMI2025
+BWA,Botswana,2025,I-4,Government service bus,0,No / unknown,S,70,GTMI2025
+BWA,Botswana,2025,I-22,e-Payment services,1,Intermediate,S,70,GTMI2025
+BWA,Botswana,2025,I-26,Digital ID for online services,0,No / unknown,S,70,GTMI2025
+BFA,Burkina Faso,2025,I-1,Government cloud,2,Yes,S,82,GTMI2025
+BFA,Burkina Faso,2025,I-3,Interoperability framework,2,Yes,S,82,GTMI2025
+BFA,Burkina Faso,2025,I-4,Government service bus,0,No / unknown,S,82,GTMI2025
+BFA,Burkina Faso,2025,I-22,e-Payment services,2,Yes,S,82,GTMI2025
+BFA,Burkina Faso,2025,I-26,Digital ID for online services,0,No / unknown,S,82,GTMI2025
+BDI,Burundi,2025,I-1,Government cloud,1,Intermediate,S,85,GTMI2025
+BDI,Burundi,2025,I-3,Interoperability framework,0,No / unknown,S,85,GTMI2025
+BDI,Burundi,2025,I-4,Government service bus,2,Yes,S,85,GTMI2025
+BDI,Burundi,2025,I-22,e-Payment services,2,Yes,S,85,GTMI2025
+BDI,Burundi,2025,I-26,Digital ID for online services,0,No / unknown,S,85,GTMI2025
+CPV,Cabo Verde,2025,I-1,Government cloud,2,Yes,S,88,GTMI2025
+CPV,Cabo Verde,2025,I-3,Interoperability framework,1,Intermediate,S,88,GTMI2025
+CPV,Cabo Verde,2025,I-4,Government service bus,2,Yes,S,88,GTMI2025
+CPV,Cabo Verde,2025,I-22,e-Payment services,2,Yes,S,88,GTMI2025
+CPV,Cabo Verde,2025,I-26,Digital ID for online services,1,Yes,S,88,GTMI2025
+CMR,Cameroon,2025,I-1,Government cloud,0,No / unknown,S,94,GTMI2025
+CMR,Cameroon,2025,I-3,Interoperability framework,0,No / unknown,S,94,GTMI2025
+CMR,Cameroon,2025,I-4,Government service bus,0,No / unknown,S,94,GTMI2025
+CMR,Cameroon,2025,I-22,e-Payment services,2,Yes,S,94,GTMI2025
+CMR,Cameroon,2025,I-26,Digital ID for online services,0,No / unknown,S,94,GTMI2025
+CAF,Central African Republic,2025,I-1,Government cloud,0,No / unknown,S,100,GTMI2025
+CAF,Central African Republic,2025,I-3,Interoperability framework,0,No / unknown,S,100,GTMI2025
+CAF,Central African Republic,2025,I-4,Government service bus,0,No / unknown,S,100,GTMI2025
+CAF,Central African Republic,2025,I-22,e-Payment services,2,Yes,S,100,GTMI2025
+CAF,Central African Republic,2025,I-26,Digital ID for online services,0,No / unknown,S,100,GTMI2025
+TCD,Chad,2025,I-1,Government cloud,0,No / unknown,R,103,GTMI2025
+TCD,Chad,2025,I-3,Interoperability framework,0,No / unknown,R,103,GTMI2025
+TCD,Chad,2025,I-4,Government service bus,0,No / unknown,R,103,GTMI2025
+TCD,Chad,2025,I-22,e-Payment services,0,No / unknown,R,103,GTMI2025
+TCD,Chad,2025,I-26,Digital ID for online services,0,No / unknown,R,103,GTMI2025
+COM,Comoros,2025,I-1,Government cloud,0,No / unknown,S,115,GTMI2025
+COM,Comoros,2025,I-3,Interoperability framework,0,No / unknown,S,115,GTMI2025
+COM,Comoros,2025,I-4,Government service bus,1,Intermediate,S,115,GTMI2025
+COM,Comoros,2025,I-22,e-Payment services,1,Intermediate,S,115,GTMI2025
+COM,Comoros,2025,I-26,Digital ID for online services,0,No / unknown,S,115,GTMI2025
+COD,"Congo, Dem. Rep.",2025,I-1,Government cloud,0,No / unknown,S,118,GTMI2025
+COD,"Congo, Dem. Rep.",2025,I-3,Interoperability framework,0,No / unknown,S,118,GTMI2025
+COD,"Congo, Dem. Rep.",2025,I-4,Government service bus,0,No / unknown,S,118,GTMI2025
+COD,"Congo, Dem. Rep.",2025,I-22,e-Payment services,2,Yes,S,118,GTMI2025
+COD,"Congo, Dem. Rep.",2025,I-26,Digital ID for online services,0,No / unknown,S,118,GTMI2025
+COG,"Congo, Rep.",2025,I-1,Government cloud,2,Yes,R,121,GTMI2025
+COG,"Congo, Rep.",2025,I-3,Interoperability framework,0,No / unknown,R,121,GTMI2025
+COG,"Congo, Rep.",2025,I-4,Government service bus,0,No / unknown,R,121,GTMI2025
+COG,"Congo, Rep.",2025,I-22,e-Payment services,2,Yes,R,121,GTMI2025
+COG,"Congo, Rep.",2025,I-26,Digital ID for online services,0,No / unknown,R,121,GTMI2025
+CIV,Cote d'Ivoire,2025,I-1,Government cloud,2,Yes,S,127,GTMI2025
+CIV,Cote d'Ivoire,2025,I-3,Interoperability framework,0,No / unknown,S,127,GTMI2025
+CIV,Cote d'Ivoire,2025,I-4,Government service bus,0,No / unknown,S,127,GTMI2025
+CIV,Cote d'Ivoire,2025,I-22,e-Payment services,2,Yes,S,127,GTMI2025
+CIV,Cote d'Ivoire,2025,I-26,Digital ID for online services,0,No / unknown,S,127,GTMI2025
+GNQ,Equatorial Guinea,2025,I-1,Government cloud,0,No / unknown,R,163,GTMI2025
+GNQ,Equatorial Guinea,2025,I-3,Interoperability framework,0,No / unknown,R,163,GTMI2025
+GNQ,Equatorial Guinea,2025,I-4,Government service bus,0,No / unknown,R,163,GTMI2025
+GNQ,Equatorial Guinea,2025,I-22,e-Payment services,0,No / unknown,R,163,GTMI2025
+GNQ,Equatorial Guinea,2025,I-26,Digital ID for online services,0,No / unknown,R,163,GTMI2025
+ERI,Eritrea,2025,I-1,Government cloud,0,No / unknown,R,166,GTMI2025
+ERI,Eritrea,2025,I-3,Interoperability framework,0,No / unknown,R,166,GTMI2025
+ERI,Eritrea,2025,I-4,Government service bus,0,No / unknown,R,166,GTMI2025
+ERI,Eritrea,2025,I-22,e-Payment services,0,No / unknown,R,166,GTMI2025
+ERI,Eritrea,2025,I-26,Digital ID for online services,0,No / unknown,R,166,GTMI2025
+SWZ,Eswatini,2025,I-1,Government cloud,0,No / unknown,S,172,GTMI2025
+SWZ,Eswatini,2025,I-3,Interoperability framework,2,Yes,S,172,GTMI2025
+SWZ,Eswatini,2025,I-4,Government service bus,0,No / unknown,S,172,GTMI2025
+SWZ,Eswatini,2025,I-22,e-Payment services,2,Yes,S,172,GTMI2025
+SWZ,Eswatini,2025,I-26,Digital ID for online services,0,No / unknown,S,172,GTMI2025
+ETH,Ethiopia,2025,I-1,Government cloud,1,Intermediate,S,175,GTMI2025
+ETH,Ethiopia,2025,I-3,Interoperability framework,2,Yes,S,175,GTMI2025
+ETH,Ethiopia,2025,I-4,Government service bus,0,No / unknown,S,175,GTMI2025
+ETH,Ethiopia,2025,I-22,e-Payment services,2,Yes,S,175,GTMI2025
+ETH,Ethiopia,2025,I-26,Digital ID for online services,1,Yes,S,175,GTMI2025
+GAB,Gabon,2025,I-1,Government cloud,0,No / unknown,S,187,GTMI2025
+GAB,Gabon,2025,I-3,Interoperability framework,0,No / unknown,S,187,GTMI2025
+GAB,Gabon,2025,I-4,Government service bus,0,No / unknown,S,187,GTMI2025
+GAB,Gabon,2025,I-22,e-Payment services,0,No / unknown,S,187,GTMI2025
+GAB,Gabon,2025,I-26,Digital ID for online services,0,No / unknown,S,187,GTMI2025
+GMB,"Gambia, The",2025,I-1,Government cloud,1,Intermediate,R,190,GTMI2025
+GMB,"Gambia, The",2025,I-3,Interoperability framework,0,No / unknown,R,190,GTMI2025
+GMB,"Gambia, The",2025,I-4,Government service bus,0,No / unknown,R,190,GTMI2025
+GMB,"Gambia, The",2025,I-22,e-Payment services,0,No / unknown,R,190,GTMI2025
+GMB,"Gambia, The",2025,I-26,Digital ID for online services,0,No / unknown,R,190,GTMI2025
+GHA,Ghana,2025,I-1,Government cloud,2,Yes,S,199,GTMI2025
+GHA,Ghana,2025,I-3,Interoperability framework,2,Yes,S,199,GTMI2025
+GHA,Ghana,2025,I-4,Government service bus,0,No / unknown,S,199,GTMI2025
+GHA,Ghana,2025,I-22,e-Payment services,2,Yes,S,199,GTMI2025
+GHA,Ghana,2025,I-26,Digital ID for online services,1,Yes,S,199,GTMI2025
+GIN,Guinea,2025,I-1,Government cloud,1,Intermediate,S,211,GTMI2025
+GIN,Guinea,2025,I-3,Interoperability framework,0,No / unknown,S,211,GTMI2025
+GIN,Guinea,2025,I-4,Government service bus,0,No / unknown,S,211,GTMI2025
+GIN,Guinea,2025,I-22,e-Payment services,1,Intermediate,S,211,GTMI2025
+GIN,Guinea,2025,I-26,Digital ID for online services,1,Yes,S,211,GTMI2025
+GNB,Guinea-Bissau,2025,I-1,Government cloud,0,No / unknown,S,214,GTMI2025
+GNB,Guinea-Bissau,2025,I-3,Interoperability framework,0,No / unknown,S,214,GTMI2025
+GNB,Guinea-Bissau,2025,I-4,Government service bus,0,No / unknown,S,214,GTMI2025
+GNB,Guinea-Bissau,2025,I-22,e-Payment services,2,Yes,S,214,GTMI2025
+GNB,Guinea-Bissau,2025,I-26,Digital ID for online services,0,No / unknown,S,214,GTMI2025
+KEN,Kenya,2025,I-1,Government cloud,2,Yes,S,268,GTMI2025
+KEN,Kenya,2025,I-3,Interoperability framework,2,Yes,S,268,GTMI2025
+KEN,Kenya,2025,I-4,Government service bus,1,Intermediate,S,268,GTMI2025
+KEN,Kenya,2025,I-22,e-Payment services,2,Yes,S,268,GTMI2025
+KEN,Kenya,2025,I-26,Digital ID for online services,1,Yes,S,268,GTMI2025
+LSO,Lesotho,2025,I-1,Government cloud,0,No / unknown,S,298,GTMI2025
+LSO,Lesotho,2025,I-3,Interoperability framework,1,Intermediate,S,298,GTMI2025
+LSO,Lesotho,2025,I-4,Government service bus,1,Intermediate,S,298,GTMI2025
+LSO,Lesotho,2025,I-22,e-Payment services,0,No / unknown,S,298,GTMI2025
+LSO,Lesotho,2025,I-26,Digital ID for online services,0,No / unknown,S,298,GTMI2025
+LBR,Liberia,2025,I-1,Government cloud,0,No / unknown,S,301,GTMI2025
+LBR,Liberia,2025,I-3,Interoperability framework,0,No / unknown,S,301,GTMI2025
+LBR,Liberia,2025,I-4,Government service bus,1,Intermediate,S,301,GTMI2025
+LBR,Liberia,2025,I-22,e-Payment services,2,Yes,S,301,GTMI2025
+LBR,Liberia,2025,I-26,Digital ID for online services,0,No / unknown,S,301,GTMI2025
+MDG,Madagascar,2025,I-1,Government cloud,0,No / unknown,S,319,GTMI2025
+MDG,Madagascar,2025,I-3,Interoperability framework,2,Yes,S,319,GTMI2025
+MDG,Madagascar,2025,I-4,Government service bus,2,Yes,S,319,GTMI2025
+MDG,Madagascar,2025,I-22,e-Payment services,1,Intermediate,S,319,GTMI2025
+MDG,Madagascar,2025,I-26,Digital ID for online services,0,No / unknown,S,319,GTMI2025
+MWI,Malawi,2025,I-1,Government cloud,1,Intermediate,S,322,GTMI2025
+MWI,Malawi,2025,I-3,Interoperability framework,0,No / unknown,S,322,GTMI2025
+MWI,Malawi,2025,I-4,Government service bus,2,Yes,S,322,GTMI2025
+MWI,Malawi,2025,I-22,e-Payment services,1,Intermediate,S,322,GTMI2025
+MWI,Malawi,2025,I-26,Digital ID for online services,0,No / unknown,S,322,GTMI2025
+MLI,Mali,2025,I-1,Government cloud,0,No / unknown,R,331,GTMI2025
+MLI,Mali,2025,I-3,Interoperability framework,0,No / unknown,R,331,GTMI2025
+MLI,Mali,2025,I-4,Government service bus,0,No / unknown,R,331,GTMI2025
+MLI,Mali,2025,I-22,e-Payment services,2,Yes,R,331,GTMI2025
+MLI,Mali,2025,I-26,Digital ID for online services,0,No / unknown,R,331,GTMI2025
+MRT,Mauritania,2025,I-1,Government cloud,1,Intermediate,S,340,GTMI2025
+MRT,Mauritania,2025,I-3,Interoperability framework,0,No / unknown,S,340,GTMI2025
+MRT,Mauritania,2025,I-4,Government service bus,0,No / unknown,S,340,GTMI2025
+MRT,Mauritania,2025,I-22,e-Payment services,2,Yes,S,340,GTMI2025
+MRT,Mauritania,2025,I-26,Digital ID for online services,1,Yes,S,340,GTMI2025
+MUS,Mauritius,2025,I-1,Government cloud,2,Yes,S,343,GTMI2025
+MUS,Mauritius,2025,I-3,Interoperability framework,2,Yes,S,343,GTMI2025
+MUS,Mauritius,2025,I-4,Government service bus,2,Yes,S,343,GTMI2025
+MUS,Mauritius,2025,I-22,e-Payment services,2,Yes,S,343,GTMI2025
+MUS,Mauritius,2025,I-26,Digital ID for online services,1,Yes,S,343,GTMI2025
+MOZ,Mozambique,2025,I-1,Government cloud,0,No / unknown,S,367,GTMI2025
+MOZ,Mozambique,2025,I-3,Interoperability framework,2,Yes,S,367,GTMI2025
+MOZ,Mozambique,2025,I-4,Government service bus,0,No / unknown,S,367,GTMI2025
+MOZ,Mozambique,2025,I-22,e-Payment services,0,No / unknown,S,367,GTMI2025
+MOZ,Mozambique,2025,I-26,Digital ID for online services,0,No / unknown,S,367,GTMI2025
+NAM,Namibia,2025,I-1,Government cloud,0,No / unknown,R,373,GTMI2025
+NAM,Namibia,2025,I-3,Interoperability framework,0,No / unknown,R,373,GTMI2025
+NAM,Namibia,2025,I-4,Government service bus,2,Yes,R,373,GTMI2025
+NAM,Namibia,2025,I-22,e-Payment services,2,Yes,R,373,GTMI2025
+NAM,Namibia,2025,I-26,Digital ID for online services,1,Yes,R,373,GTMI2025
+NER,Niger,2025,I-1,Government cloud,0,No / unknown,S,391,GTMI2025
+NER,Niger,2025,I-3,Interoperability framework,0,No / unknown,S,391,GTMI2025
+NER,Niger,2025,I-4,Government service bus,0,No / unknown,S,391,GTMI2025
+NER,Niger,2025,I-22,e-Payment services,0,No / unknown,S,391,GTMI2025
+NER,Niger,2025,I-26,Digital ID for online services,0,No / unknown,S,391,GTMI2025
+NGA,Nigeria,2025,I-1,Government cloud,1,Intermediate,S,394,GTMI2025
+NGA,Nigeria,2025,I-3,Interoperability framework,2,Yes,S,394,GTMI2025
+NGA,Nigeria,2025,I-4,Government service bus,0,No / unknown,S,394,GTMI2025
+NGA,Nigeria,2025,I-22,e-Payment services,2,Yes,S,394,GTMI2025
+NGA,Nigeria,2025,I-26,Digital ID for online services,1,Yes,S,394,GTMI2025
+RWA,Rwanda,2025,I-1,Government cloud,2,Yes,S,442,GTMI2025
+RWA,Rwanda,2025,I-3,Interoperability framework,0,No / unknown,S,442,GTMI2025
+RWA,Rwanda,2025,I-4,Government service bus,2,Yes,S,442,GTMI2025
+RWA,Rwanda,2025,I-22,e-Payment services,2,Yes,S,442,GTMI2025
+RWA,Rwanda,2025,I-26,Digital ID for online services,0,No / unknown,S,442,GTMI2025
+STP,Sao Tome and Principe,2025,I-1,Government cloud,0,No / unknown,R,451,GTMI2025
+STP,Sao Tome and Principe,2025,I-3,Interoperability framework,1,Intermediate,R,451,GTMI2025
+STP,Sao Tome and Principe,2025,I-4,Government service bus,0,No / unknown,R,451,GTMI2025
+STP,Sao Tome and Principe,2025,I-22,e-Payment services,0,No / unknown,R,451,GTMI2025
+STP,Sao Tome and Principe,2025,I-26,Digital ID for online services,0,No / unknown,R,451,GTMI2025
+SEN,Senegal,2025,I-1,Government cloud,1,Intermediate,R,457,GTMI2025
+SEN,Senegal,2025,I-3,Interoperability framework,0,No / unknown,R,457,GTMI2025
+SEN,Senegal,2025,I-4,Government service bus,0,No / unknown,R,457,GTMI2025
+SEN,Senegal,2025,I-22,e-Payment services,0,No / unknown,R,457,GTMI2025
+SEN,Senegal,2025,I-26,Digital ID for online services,0,No / unknown,R,457,GTMI2025
+SYC,Seychelles,2025,I-1,Government cloud,0,No / unknown,S,463,GTMI2025
+SYC,Seychelles,2025,I-3,Interoperability framework,0,No / unknown,S,463,GTMI2025
+SYC,Seychelles,2025,I-4,Government service bus,0,No / unknown,S,463,GTMI2025
+SYC,Seychelles,2025,I-22,e-Payment services,2,Yes,S,463,GTMI2025
+SYC,Seychelles,2025,I-26,Digital ID for online services,1,Yes,S,463,GTMI2025
+SLE,Sierra Leone,2025,I-1,Government cloud,0,No / unknown,S,466,GTMI2025
+SLE,Sierra Leone,2025,I-3,Interoperability framework,1,Intermediate,S,466,GTMI2025
+SLE,Sierra Leone,2025,I-4,Government service bus,1,Intermediate,S,466,GTMI2025
+SLE,Sierra Leone,2025,I-22,e-Payment services,2,Yes,S,466,GTMI2025
+SLE,Sierra Leone,2025,I-26,Digital ID for online services,0,No / unknown,S,466,GTMI2025
+SOM,"Somalia, Fed. Rep.",2025,I-1,Government cloud,0,No / unknown,S,481,GTMI2025
+SOM,"Somalia, Fed. Rep.",2025,I-3,Interoperability framework,0,No / unknown,S,481,GTMI2025
+SOM,"Somalia, Fed. Rep.",2025,I-4,Government service bus,0,No / unknown,S,481,GTMI2025
+SOM,"Somalia, Fed. Rep.",2025,I-22,e-Payment services,0,No / unknown,S,481,GTMI2025
+SOM,"Somalia, Fed. Rep.",2025,I-26,Digital ID for online services,0,No / unknown,S,481,GTMI2025
+ZAF,South Africa,2025,I-1,Government cloud,2,Yes,S,484,GTMI2025
+ZAF,South Africa,2025,I-3,Interoperability framework,2,Yes,S,484,GTMI2025
+ZAF,South Africa,2025,I-4,Government service bus,1,Intermediate,S,484,GTMI2025
+ZAF,South Africa,2025,I-22,e-Payment services,2,Yes,S,484,GTMI2025
+ZAF,South Africa,2025,I-26,Digital ID for online services,0,No / unknown,S,484,GTMI2025
+SSD,South Sudan,2025,I-1,Government cloud,0,No / unknown,R,487,GTMI2025
+SSD,South Sudan,2025,I-3,Interoperability framework,0,No / unknown,R,487,GTMI2025
+SSD,South Sudan,2025,I-4,Government service bus,0,No / unknown,R,487,GTMI2025
+SSD,South Sudan,2025,I-22,e-Payment services,2,Yes,R,487,GTMI2025
+SSD,South Sudan,2025,I-26,Digital ID for online services,0,No / unknown,R,487,GTMI2025
+SDN,Sudan,2025,I-1,Government cloud,0,No / unknown,R,505,GTMI2025
+SDN,Sudan,2025,I-3,Interoperability framework,0,No / unknown,R,505,GTMI2025
+SDN,Sudan,2025,I-4,Government service bus,0,No / unknown,R,505,GTMI2025
+SDN,Sudan,2025,I-22,e-Payment services,0,No / unknown,R,505,GTMI2025
+SDN,Sudan,2025,I-26,Digital ID for online services,0,No / unknown,R,505,GTMI2025
+TZA,Tanzania,2025,I-1,Government cloud,2,Yes,S,526,GTMI2025
+TZA,Tanzania,2025,I-3,Interoperability framework,2,Yes,S,526,GTMI2025
+TZA,Tanzania,2025,I-4,Government service bus,2,Yes,S,526,GTMI2025
+TZA,Tanzania,2025,I-22,e-Payment services,2,Yes,S,526,GTMI2025
+TZA,Tanzania,2025,I-26,Digital ID for online services,1,Yes,S,526,GTMI2025
+TGO,Togo,2025,I-1,Government cloud,0,No / unknown,S,535,GTMI2025
+TGO,Togo,2025,I-3,Interoperability framework,1,Intermediate,S,535,GTMI2025
+TGO,Togo,2025,I-4,Government service bus,0,No / unknown,S,535,GTMI2025
+TGO,Togo,2025,I-22,e-Payment services,2,Yes,S,535,GTMI2025
+TGO,Togo,2025,I-26,Digital ID for online services,1,Yes,S,535,GTMI2025
+UGA,Uganda,2025,I-1,Government cloud,2,Yes,S,556,GTMI2025
+UGA,Uganda,2025,I-3,Interoperability framework,2,Yes,S,556,GTMI2025
+UGA,Uganda,2025,I-4,Government service bus,2,Yes,S,556,GTMI2025
+UGA,Uganda,2025,I-22,e-Payment services,2,Yes,S,556,GTMI2025
+UGA,Uganda,2025,I-26,Digital ID for online services,1,Yes,S,556,GTMI2025
+ZMB,Zambia,2025,I-1,Government cloud,1,Intermediate,S,592,GTMI2025
+ZMB,Zambia,2025,I-3,Interoperability framework,2,Yes,S,592,GTMI2025
+ZMB,Zambia,2025,I-4,Government service bus,2,Yes,S,592,GTMI2025
+ZMB,Zambia,2025,I-22,e-Payment services,2,Yes,S,592,GTMI2025
+ZMB,Zambia,2025,I-26,Digital ID for online services,0,No / unknown,S,592,GTMI2025
+ZWE,Zimbabwe,2025,I-1,Government cloud,0,No / unknown,S,595,GTMI2025
+ZWE,Zimbabwe,2025,I-3,Interoperability framework,0,No / unknown,S,595,GTMI2025
+ZWE,Zimbabwe,2025,I-4,Government service bus,0,No / unknown,S,595,GTMI2025
+ZWE,Zimbabwe,2025,I-22,e-Payment services,2,Yes,S,595,GTMI2025
+ZWE,Zimbabwe,2025,I-26,Digital ID for online services,0,No / unknown,S,595,GTMI2025

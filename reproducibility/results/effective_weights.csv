@@ -1,0 +1,25 @@
+item,effective_weight_in_original_composite,normalization_divisor,zero_interpretation
+id_auth2,0.16666666666666666,1,No or not operational
+gt_i42,0.05555555555555555,3,No or not operational
+gt_i423,0.05555555555555555,3,Unknown
+gt_i424,0.05555555555555555,1,No/Unknown inseparable
+gt_i6,0.05555555555555555,2,No or not operational
+gt_i66,0.05555555555555555,3,Unknown
+gt_i67,0.05555555555555555,2,No or not operational
+gt_i22,0.041666666666666664,2,No or not operational
+gt_i222,0.041666666666666664,2,Unknown
+gt_i223,0.041666666666666664,4,Unknown
+gt_i224,0.041666666666666664,1,No/Unknown inseparable
+gt_i2,0.027777777777777776,2,No or not operational
+gt_i24,0.027777777777777776,2,Unknown
+gt_i3,0.027777777777777776,2,No/Unknown inseparable
+gt_i34,0.027777777777777776,2,Unknown
+gt_i4,0.027777777777777776,2,No or not operational
+gt_i44,0.027777777777777776,2,Unknown
+gt_i513,0.023809523809523808,2,No or not operational
+gt_i77,0.023809523809523808,2,No or not operational
+gt_i88,0.023809523809523808,2,No or not operational
+gt_i97,0.023809523809523808,2,No or not operational
+gt_i119,0.023809523809523808,2,No or not operational
+gt_i126,0.023809523809523808,2,No or not operational
+gt_i146,0.023809523809523808,2,No or not operational

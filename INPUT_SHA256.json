@@ -1,0 +1,17 @@
+{
+  "reproducibility/data/11_National_Data.csv": "a0770444481877470c63622d0f37e606de0f7bc2c77b4ec3eca9ee76ff4a2fbd",
+  "reproducibility/data/13_VUP_Payments.csv": "8136473c1c5d43f8e7cfef9c7642e891e2707b7f52fc2a855788e42133330d8e",
+  "reproducibility/data/14_VUP_Phones.csv": "446e424a1ebc2169d29e37eaf955f852b060932f2d7f1c6faf0af56f8c8d4c47",
+  "reproducibility/data/15_VUP_Full_Payment.csv": "b0243983766f7bee30dbc5aeabbec6d9fdbf1a9df7e1c3481e902826077234a4",
+  "reproducibility/data/16_Fig1_WGI.csv": "6e631a92c1fba778014387b673adfb162455d1fd4c2ac487578a0d10bb904824",
+  "reproducibility/data/17_Fig1_GTMI.csv": "033b95945fb7accbbcabb472ed9d13059142ac7770773d466d70d964f5c39e9c",
+  "reproducibility/data/18_Fig1_Poverty.csv": "74c864d1f29808672459b7c0c66c5c6eeba496a8505b1552875f8f855a64bf02",
+  "reproducibility/data/19_Poverty_History.csv": "55aac37a690c94b3817d4ab3954a10e860c2bcd565305dd7ba15ee99047e4f4b",
+  "reproducibility/data/20_Fig1_Capabilities.csv": "ecd2db704d7d34c648dc459649bd0e3a9e15319e47912a3cca987ca8843cc759",
+  "reproducibility/data/21_Country_Mapping.csv": "e6647e08c29172aa95952be3a9dea706411a64504843b39957dbe2efc17c4f10",
+  "reproducibility/data/25_GTMI_Audit.csv": "29b2aaa4b404426c96c368472bed1fa3101691646ec135b2d3f1b391462cf954",
+  "reproducibility/data/eicv7_full_payment.csv": "c2b610285bd9afecd2de37699c3b852c4000b7a0282f0d8df6dc0b6ac77e3abd",
+  "reproducibility/data/eicv7_payments.csv": "8136473c1c5d43f8e7cfef9c7642e891e2707b7f52fc2a855788e42133330d8e",
+  "reproducibility/data/eicv7_phone_ownership.csv": "f61824f8c09efb3333fb485f905d2ae0cd04dfd128d3fe72261023608a40ad6f",
+  "reproducibility/data/indicator_map.csv": "dc9a645e1ec55100a06e205f8b7636eb9c263308cab6b131718e20d36f71a427"
+}
