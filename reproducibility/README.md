@@ -34,6 +34,3 @@ The historical literature inventory records 67 distinct PDF files against an ear
 
 Source locators are recorded in the bibliography, workbook, and `source_manifest.json`. The repository-level `SHA256SUMS.csv` identifies the deposited files. `INPUT_SHA256.json` records frozen numerical inputs. Cite the commit corresponding to the version used for submission.
 
-## Assistance disclosure
-
-OpenAI ChatGPT/Codex assisted code preparation, numerical checking, figure preparation, and documentation. These uses are disclosed in the manuscript declarations. Source interpretation and final scientific responsibility remain with the authors.

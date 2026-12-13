@@ -55,11 +55,7 @@ See `reproducibility/README.md` for detailed source links and assumptions. Inter
 
 This is a pre-submission reproducibility deposit. Use `CITATION.cff` for the software/data bundle. The paper's author list and publication details will be added to a versioned release after author sign-off. No DOI or journal acceptance is claimed. A later archival DOI can be added after a verified release.
 
-## Assistance disclosure
-
-OpenAI ChatGPT/Codex assisted drafting, deterministic analysis code, numerical checks and plotting. Model version was not recorded. Interpretation, source verification and release approval remain the authors' responsibility.
-
-## Alignment update: 14 December 2026
+## Manuscript alignment
 
 The supplements and mappings follow the revised manuscript: 40 main-text sources and three supplement-only sources, six propositions, and the six-stage Rwanda workflow. The framework includes corrective authority and follow-up under P2 and treats C0–C3 as alternative configurations. All six numerical result files reproduce the previous values. The workbook retains 37 sheets.
 
