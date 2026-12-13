@@ -5,7 +5,7 @@
     "sha256": "751fc8e567bcfcbe5002e47c8a84b8605c53b71ad188c7c1323b13ba886c1e25",
     "bytes": 5421341,
     "provenance": "Previously retained source copy; revision checks 11 December 2026 do not establish original download time",
-    "included": false
+    "included": true
   },
   {
     "name": "EICV7_VUP.pdf",

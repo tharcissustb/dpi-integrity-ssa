@@ -1,15 +1,39 @@
-# Reproduction and provenance
+# Reproduction materials
 
-Run `python reproduce.py` and `python framework_figure.py` from this directory. Python packages and tested versions are in requirements.txt and environment.json. The scripts rebuild sensitivity CSVs and the national/programme/framework vector figures from frozen inputs. No causal model is fitted.
+This package accompanies the manuscript dated 14 December 2026 and Supplementary Materials A and B. It preserves the numerical input extracts and distinguishes national capability summaries from programme-level delivery statistics. The Rwanda application is descriptive; no causal model is fitted.
 
-The original categorical score is reconstructed and checked against the inherited panel. The original 47-economy sample is held fixed for weighting/aggregation/item checks. Unknown-as-missing scenarios use their own matched complete-case samples (7 and 5 economies); Rwanda is unavailable in these scenarios. Missing numerical CSV cells are unavailable, not zero. Geometric/minimum and architecture-neutral summaries are diagnostic alternatives, not validated indices.
+## Run
 
-Workbook B retains live original calculations. Sheets 31–36 are clearly labeled analysis/documentation snapshots. Rerun Python and replace corresponding result tables after input changes; they are not automatically recalculated by Excel. The workbook retains quarantined legacy thesis variables for traceability; pay_use and legacy outcome fields do not enter the manuscript analysis.
+From this directory, run:
 
-Frozen data were exported from the supplied predecessor workbook. Official GTMI December 2025 comparison contains 2,970 matching entries. Exact predecessor WGI/WDI retrieval timestamps and the original contextual figure-generation script were not recovered. The contextual figure is preserved as supplied and moved to Supplement A2; supplied contextual CSVs and metadata remain available. This is a limitation, not a claim of a new independent API download.
+```bash
+python reproduce.py
+python framework_figure.py
+```
 
-The supplied paper archive contains 67 distinct PDFs. full_text_inventory_sha256.csv records names, sizes and hashes without redistributing copyrighted papers. The earlier 70-selection report cannot be reconciled beyond identifying three unknown records. Evidence verification CSV distinguishes selected source-passage checks, official documentation checks and bibliography/co-author assessment only.
+Both scripts resolve paths relative to their own location. Dependencies are listed in `requirements.txt`; the retained environment record identifies the earlier numerical build. `reproduce.py` writes six CSV outputs to `results/` and national/programme vector figures to `../figs/`. `framework_figure.py` writes the conditional framework as PDF and PNG. The framework graphic is a schematic of proposed relationships.
 
-Primary access points: GTMI https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset ; ID4D https://id4d.worldbank.org/global-dataset ; NISR https://statistics.gov.rw/sites/default/files/documents/2025-07/EICV7_VUP_Thematic_Report__0.pdf ; LODA https://www.loda.gov.rw/updates/news-detail/loda-launches-awareness-campaign-to-help-vup-recipients-access-support-through-digital-payments ; WGI https://www.worldbank.org/en/publication/worldwide-governance-indicators ; poverty https://data.worldbank.org/indicator/SI.POV.DDAY . Source documents retain their original rights; third-party article PDFs are not included.
+## Measurement and data
 
-AI assistance: OpenAI ChatGPT/Codex assisted drafting, deterministic code preparation and schematic plotting. Model version was not recorded. Source definitions, assumptions and code are supplied; the outputs do not validate the conceptual framework.
+The baseline categorical composite is reconstructed from frozen inputs. Weighting, item-omission, and aggregation comparisons retain the same 47 economies. Unknown-as-missing scenarios use matched complete-case subsets of seven and five economies; neither includes Rwanda. Blank numerical CSV entries denote unavailable results. Architecture-neutral and alternative aggregation specifications assess measurement sensitivity rather than validate an index.
+
+Workbook sheets 06–08 and 12 retain formula-based calculations. Sheets 31–33 contain script-generated sensitivity snapshots. After an input change, rerun the script and replace the associated snapshot tables; Excel does not regenerate those scenarios automatically. Documentation worksheets 03 and 34 reproduce the current proposition and workflow mappings, also supplied as CSV files. Raw worksheet headers are on row 5 and observations begin on row 6.
+
+## Figures and manuscript identifiers
+
+- Main Figure 1: conditional framework (`Figure_Framework.pdf` and `.png`). P2 includes corrective authority and follow-up. C0–C3 describe alternative configurations without progression arrows.
+- Main Figure 2: VUP delivery and access (`Figure_Programme_Delivery.pdf`).
+- Supplementary Figure A1: Rwanda national capability profile (`Figure_R1_National_Profile.pdf`).
+- Supplementary Figure A2: regional context (`Figure_1_Context.pdf`). Historical `Fig1` worksheet and CSV names refer to this contextual figure and are retained for reference compatibility.
+
+## Provenance
+
+The GTMI comparison contains 2,970 matching entries. This establishes transcription agreement with the archived official release. Original predecessor WGI/WDI retrieval timestamps are unavailable; those predecessor outcomes and the unresolved `pay_use` variable do not enter the national diagnostic. The separate contextual extract retains its recorded source notes and observation years. Its original figure-generation script is unavailable, so the contextual figure is retained with the frozen supporting tables.
+
+The historical literature inventory records 67 distinct PDF files against an earlier report of 70 selections. Three records remain unidentified. These historical counts do not define a current systematic-review corpus. The inventory includes filenames, sizes, and hashes without redistributing copyrighted papers. `evidence_verification.csv` distinguishes source-specific verification scope; bibliographic checks do not imply independent appraisal of every passage.
+
+Source locators are recorded in the bibliography, workbook, and `source_manifest.json`. The repository-level `SHA256SUMS.csv` identifies the deposited files. `INPUT_SHA256.json` records frozen numerical inputs. Cite the commit corresponding to the version used for submission.
+
+## Assistance disclosure
+
+OpenAI ChatGPT/Codex assisted code preparation, numerical checking, figure preparation, and documentation. These uses are disclosed in the manuscript declarations. Source interpretation and final scientific responsibility remain with the authors.
